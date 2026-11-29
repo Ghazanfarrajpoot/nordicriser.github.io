@@ -69,6 +69,8 @@ pageSlug: work
           </div>
           {%- if cs.link %}
           <a href="{{ cs.link | localeUrl(locale) }}" class="service-link">{{ cs.linkLabel }} →</a>
+          {%- elif cs.externalUrl %}
+          <a href="{{ cs.externalUrl }}" class="service-link" target="_blank" rel="noopener">{{ cs.linkLabel }} ↗</a>
           {%- endif %}
         </div>
       </div>

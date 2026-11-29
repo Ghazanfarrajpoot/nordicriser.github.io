@@ -1718,6 +1718,25 @@
           "result": "Live på portal.nordicriser.com med egen domän och automatisk SSL."
         },
         {
+          "type": "Lönekontroll (internt byggd)",
+          "id": "lonekoll",
+          "title": "Lönekoll",
+          "challengeLabel": "Utmaning",
+          "challenge": "Tim- och skiftanställda i Sverige har svårt att kontrollera om lönen följer kollektivavtalet: reglerna för OB, övertid och semesterlön är krångliga.",
+          "buildLabel": "Bygge",
+          "build": "En webbapp som gör om loggade pass till en uppskattad lönespecifikation med satserna i fem svenska kollektivavtal, förklarar varje rad, jämför med vad som faktiskt betalats och exporterar en PDF — på svenska, engelska, urdu och arabiska.",
+          "stackLabel": "Teknikstack",
+          "stack": [
+            "Next.js",
+            "PostgreSQL (EU)",
+            "TypeScript"
+          ],
+          "resultLabel": "Resultat",
+          "result": "Live på lonekoll.nordicriser.com.",
+          "externalUrl": "https://lonekoll.nordicriser.com",
+          "linkLabel": "Testa Lönekoll"
+        },
+        {
           "type": "Flerspråkig marknadsföringsplattform (internt byggd)",
           "id": "nordicriser-com",
           "title": "%%products.items.3.name%%",

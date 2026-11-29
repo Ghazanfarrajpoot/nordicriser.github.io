@@ -948,6 +948,25 @@
           "result": "portal.nordicriser.com پر اپنی مرضی کے ڈومین اور خودکار SSL کے ساتھ لائیو۔"
         },
         {
+          "type": "تنخواہ چیکر (اندرونی)",
+          "id": "lonekoll",
+          "title": "Lönekoll",
+          "challengeLabel": "چیلنج",
+          "challenge": "سویڈن میں گھنٹہ وار اور شفٹ میں کام کرنے والوں کے لیے یہ جانچنا مشکل ہے کہ ان کی تنخواہ اجتماعی معاہدے کے مطابق ہے یا نہیں: غیر معمولی اوقات کے الاؤنس، اوور ٹائم اور چھٹی کی تنخواہ کے اصول پیچیدہ ہیں۔",
+          "buildLabel": "تعمیر",
+          "build": "ایک ویب ایپ جو درج کی گئی شفٹوں کو پانچ سویڈش اجتماعی معاہدوں کی شرحوں سے تخمینی تنخواہ پرچی میں بدلتی ہے، ہر سطر کی وضاحت کرتی ہے، اصل ادائیگی سے موازنہ کرتی ہے اور PDF برآمد کرتی ہے — سویڈش، انگریزی، اردو اور عربی میں۔",
+          "stackLabel": "اسٹیک",
+          "stack": [
+            "Next.js",
+            "PostgreSQL (EU)",
+            "TypeScript"
+          ],
+          "resultLabel": "نتیجہ",
+          "result": "lonekoll.nordicriser.com پر دستیاب۔",
+          "externalUrl": "https://lonekoll.nordicriser.com",
+          "linkLabel": "Lönekoll آزمائیں"
+        },
+        {
           "type": "کثیر لسانی مارکیٹنگ پلیٹ فارم (اندرونی)",
           "id": "nordicriser-com",
           "title": "%%products.items.3.name%%",

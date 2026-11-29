@@ -948,6 +948,25 @@
           "result": "En ligne sur portal.nordicriser.com avec domaine personnalisé et SSL automatique."
         },
         {
+          "type": "Vérificateur de salaire (développé en interne)",
+          "id": "lonekoll",
+          "title": "Lönekoll",
+          "challengeLabel": "Défi",
+          "challenge": "En Suède, les salariés horaires et postés ont du mal à vérifier si leur salaire respecte leur convention collective : les règles de majorations, d'heures supplémentaires et de congés payés sont complexes.",
+          "buildLabel": "Réalisation",
+          "build": "Une application web qui transforme les postes saisis en fiche de paie estimée selon les taux de cinq conventions collectives suédoises, explique chaque ligne, la compare au montant réellement versé et l'exporte en PDF — en suédois, anglais, ourdou et arabe.",
+          "stackLabel": "Technologie",
+          "stack": [
+            "Next.js",
+            "PostgreSQL (EU)",
+            "TypeScript"
+          ],
+          "resultLabel": "Résultat",
+          "result": "En ligne sur lonekoll.nordicriser.com.",
+          "externalUrl": "https://lonekoll.nordicriser.com",
+          "linkLabel": "Essayer Lönekoll"
+        },
+        {
           "type": "Plateforme marketing multilingue (interne)",
           "id": "nordicriser-com",
           "title": "%%products.items.3.name%%",

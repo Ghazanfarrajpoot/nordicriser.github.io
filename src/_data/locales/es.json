@@ -948,6 +948,25 @@
           "result": "En vivo en portal.nordicriser.com con dominio propio y SSL automático."
         },
         {
+          "type": "Verificador de nómina (desarrollo propio)",
+          "id": "lonekoll",
+          "title": "Lönekoll",
+          "challengeLabel": "Desafío",
+          "challenge": "A los trabajadores por horas y por turnos en Suecia les cuesta comprobar si su salario cumple el convenio colectivo: las reglas de pluses, horas extra y vacaciones son complejas.",
+          "buildLabel": "Construcción",
+          "build": "Una aplicación web que convierte los turnos registrados en una nómina estimada con las tarifas de cinco convenios colectivos suecos, explica cada línea, la compara con lo realmente pagado y exporta un PDF, en sueco, inglés, urdu y árabe.",
+          "stackLabel": "Tecnología",
+          "stack": [
+            "Next.js",
+            "PostgreSQL (EU)",
+            "TypeScript"
+          ],
+          "resultLabel": "Resultado",
+          "result": "En línea en lonekoll.nordicriser.com.",
+          "externalUrl": "https://lonekoll.nordicriser.com",
+          "linkLabel": "Probar Lönekoll"
+        },
+        {
           "type": "Plataforma de Marketing Multilingüe (Interna)",
           "id": "nordicriser-com",
           "title": "%%products.items.3.name%%",

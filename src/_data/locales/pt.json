@@ -948,6 +948,25 @@
           "result": "Ativo em portal.nordicriser.com com domínio próprio e SSL automático."
         },
         {
+          "type": "Verificador de salário (desenvolvimento próprio)",
+          "id": "lonekoll",
+          "title": "Lönekoll",
+          "challengeLabel": "Desafio",
+          "challenge": "Na Suécia, quem trabalha à hora ou por turnos tem dificuldade em verificar se o salário cumpre a convenção coletiva: as regras de subsídios, horas extra e férias são complexas.",
+          "buildLabel": "Construção",
+          "build": "Uma aplicação web que converte os turnos registados num recibo de vencimento estimado com as taxas de cinco convenções coletivas suecas, explica cada linha, compara com o valor realmente pago e exporta um PDF — em sueco, inglês, urdu e árabe.",
+          "stackLabel": "Stack",
+          "stack": [
+            "Next.js",
+            "PostgreSQL (EU)",
+            "TypeScript"
+          ],
+          "resultLabel": "Resultado",
+          "result": "Online em lonekoll.nordicriser.com.",
+          "externalUrl": "https://lonekoll.nordicriser.com",
+          "linkLabel": "Experimentar o Lönekoll"
+        },
+        {
           "type": "Plataforma de Marketing Multilingue (Interna)",
           "id": "nordicriser-com",
           "title": "%%products.items.3.name%%",

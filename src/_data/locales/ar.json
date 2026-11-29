@@ -948,6 +948,25 @@
           "result": "مباشر على portal.nordicriser.com بنطاق مخصص وشهادة SSL آلية."
         },
         {
+          "type": "مدقق الأجور (داخلي)",
+          "id": "lonekoll",
+          "title": "Lönekoll",
+          "challengeLabel": "التحدي",
+          "challenge": "يصعب على العاملين بالساعة وبنظام المناوبات في السويد التحقق مما إذا كان أجرهم يتبع الاتفاقية الجماعية: فقواعد بدل الساعات غير الاعتيادية والعمل الإضافي وأجر الإجازة معقدة.",
+          "buildLabel": "البناء",
+          "build": "تطبيق ويب يحوّل المناوبات المسجلة إلى قسيمة راتب تقديرية وفق معدلات خمس اتفاقيات جماعية سويدية، ويشرح كل بند، ويقارنه بما دُفع فعلًا، ويصدّره بصيغة PDF — بالسويدية والإنجليزية والأردية والعربية.",
+          "stackLabel": "التقنيات",
+          "stack": [
+            "Next.js",
+            "PostgreSQL (EU)",
+            "TypeScript"
+          ],
+          "resultLabel": "النتيجة",
+          "result": "متاح على lonekoll.nordicriser.com.",
+          "externalUrl": "https://lonekoll.nordicriser.com",
+          "linkLabel": "جرّب Lönekoll"
+        },
+        {
           "type": "منصة تسويقية متعددة اللغات (داخلية)",
           "id": "nordicriser-com",
           "title": "%%products.items.3.name%%",

@@ -1380,6 +1380,25 @@
           "result": "Live at portal.nordicriser.com with custom domain and automatic SSL."
         },
         {
+          "type": "Pay Checker (In-House)",
+          "id": "lonekoll",
+          "title": "Lönekoll",
+          "challengeLabel": "Challenge",
+          "challenge": "Hourly and shift workers in Sweden struggle to check whether their pay follows their collective agreement: unsocial-hours, overtime and holiday-pay rules are complex.",
+          "buildLabel": "Build",
+          "build": "A web app that turns logged shifts into an estimated payslip using the rates of five Swedish collective agreements, explains every line, compares it with what was actually paid and exports a PDF — in Swedish, English, Urdu and Arabic.",
+          "stackLabel": "Stack",
+          "stack": [
+            "Next.js",
+            "PostgreSQL (EU)",
+            "TypeScript"
+          ],
+          "resultLabel": "Result",
+          "result": "Live at lonekoll.nordicriser.com.",
+          "externalUrl": "https://lonekoll.nordicriser.com",
+          "linkLabel": "Try Lönekoll"
+        },
+        {
           "type": "Multilingual Marketing Platform (In-House)",
           "id": "nordicriser-com",
           "title": "%%products.items.3.name%%",

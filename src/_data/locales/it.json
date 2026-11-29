@@ -948,6 +948,25 @@
           "result": "Live su portal.nordicriser.com con dominio personalizzato e SSL automatico."
         },
         {
+          "type": "Verifica stipendio (sviluppo interno)",
+          "id": "lonekoll",
+          "title": "Lönekoll",
+          "challengeLabel": "Sfida",
+          "challenge": "In Svezia chi lavora a ore o su turni fatica a verificare se la paga rispetta il contratto collettivo: le regole su maggiorazioni, straordinari e ferie sono complesse.",
+          "buildLabel": "Realizzazione",
+          "build": "Un'app web che trasforma i turni registrati in una busta paga stimata con le tariffe di cinque contratti collettivi svedesi, spiega ogni voce, la confronta con quanto effettivamente pagato ed esporta un PDF — in svedese, inglese, urdu e arabo.",
+          "stackLabel": "Tecnologia",
+          "stack": [
+            "Next.js",
+            "PostgreSQL (EU)",
+            "TypeScript"
+          ],
+          "resultLabel": "Risultato",
+          "result": "Online su lonekoll.nordicriser.com.",
+          "externalUrl": "https://lonekoll.nordicriser.com",
+          "linkLabel": "Prova Lönekoll"
+        },
+        {
           "type": "Piattaforma di Marketing Multilingue (Interna)",
           "id": "nordicriser-com",
           "title": "%%products.items.3.name%%",

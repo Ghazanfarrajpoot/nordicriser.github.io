@@ -948,6 +948,25 @@
           "result": "Live unter portal.nordicriser.com mit eigener Domain und automatischem SSL."
         },
         {
+          "type": "Lohnprüfer (intern entwickelt)",
+          "id": "lonekoll",
+          "title": "Lönekoll",
+          "challengeLabel": "Herausforderung",
+          "challenge": "Stunden- und Schichtarbeitende in Schweden können kaum prüfen, ob ihr Lohn dem Tarifvertrag entspricht: Die Regeln für Zuschläge, Überstunden und Urlaubsgeld sind komplex.",
+          "buildLabel": "Umsetzung",
+          "build": "Eine Web-App, die erfasste Schichten mit den Sätzen von fünf schwedischen Tarifverträgen in eine geschätzte Lohnabrechnung umrechnet, jede Zeile erklärt, sie mit der tatsächlichen Zahlung vergleicht und als PDF exportiert — auf Schwedisch, Englisch, Urdu und Arabisch.",
+          "stackLabel": "Technologie",
+          "stack": [
+            "Next.js",
+            "PostgreSQL (EU)",
+            "TypeScript"
+          ],
+          "resultLabel": "Ergebnis",
+          "result": "Live unter lonekoll.nordicriser.com.",
+          "externalUrl": "https://lonekoll.nordicriser.com",
+          "linkLabel": "Lönekoll testen"
+        },
+        {
           "type": "Mehrsprachige Marketingplattform (intern entwickelt)",
           "id": "nordicriser-com",
           "title": "%%products.items.3.name%%",

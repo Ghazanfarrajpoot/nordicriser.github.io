@@ -948,6 +948,25 @@
           "result": "Działa pod adresem portal.nordicriser.com z własną domeną i automatycznym SSL."
         },
         {
+          "type": "Kontrola wynagrodzenia (rozwiązanie własne)",
+          "id": "lonekoll",
+          "title": "Lönekoll",
+          "challengeLabel": "Wyzwanie",
+          "challenge": "Pracownicy godzinowi i zmianowi w Szwecji z trudem sprawdzają, czy ich płaca jest zgodna z układem zbiorowym: zasady dodatków, nadgodzin i wynagrodzenia urlopowego są złożone.",
+          "buildLabel": "Realizacja",
+          "build": "Aplikacja internetowa, która zamienia zapisane zmiany w szacunkowy pasek płacowy według stawek pięciu szwedzkich układów zbiorowych, objaśnia każdą pozycję, porównuje ją z faktyczną wypłatą i eksportuje PDF — po szwedzku, angielsku, w urdu i po arabsku.",
+          "stackLabel": "Technologia",
+          "stack": [
+            "Next.js",
+            "PostgreSQL (EU)",
+            "TypeScript"
+          ],
+          "resultLabel": "Rezultat",
+          "result": "Działa pod adresem lonekoll.nordicriser.com.",
+          "externalUrl": "https://lonekoll.nordicriser.com",
+          "linkLabel": "Wypróbuj Lönekoll"
+        },
+        {
           "type": "Wielojęzyczna Platforma Marketingowa (Wewnętrzna)",
           "id": "nordicriser-com",
           "title": "%%products.items.3.name%%",

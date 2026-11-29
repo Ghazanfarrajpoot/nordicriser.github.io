@@ -948,6 +948,25 @@
           "result": "Live op portal.nordicriser.com met een eigen domein en automatische SSL."
         },
         {
+          "type": "Loonchecker (intern ontwikkeld)",
+          "id": "lonekoll",
+          "title": "Lönekoll",
+          "challengeLabel": "Uitdaging",
+          "challenge": "Uur- en ploegwerkers in Zweden kunnen moeilijk nagaan of hun loon de cao volgt: de regels voor toeslagen, overuren en vakantiegeld zijn ingewikkeld.",
+          "buildLabel": "Bouw",
+          "build": "Een webapp die geregistreerde diensten met de tarieven van vijf Zweedse cao's omzet in een geschatte loonstrook, elke regel uitlegt, vergelijkt met wat echt is betaald en als pdf exporteert — in het Zweeds, Engels, Urdu en Arabisch.",
+          "stackLabel": "Techniek",
+          "stack": [
+            "Next.js",
+            "PostgreSQL (EU)",
+            "TypeScript"
+          ],
+          "resultLabel": "Resultaat",
+          "result": "Live op lonekoll.nordicriser.com.",
+          "externalUrl": "https://lonekoll.nordicriser.com",
+          "linkLabel": "Probeer Lönekoll"
+        },
+        {
           "type": "Meertalig Marketingplatform (Intern)",
           "id": "nordicriser-com",
           "title": "%%products.items.3.name%%",
