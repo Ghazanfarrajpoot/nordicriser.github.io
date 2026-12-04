@@ -162,7 +162,7 @@
             },
             {
               "file": "schedule-month.jpg",
-              "alt": "Monatskalender mit den im September geplanten Arbeitsaufträgen"
+              "alt": "Monatskalender mit geplanten Arbeitsaufträgen"
             }
           ]
         },
@@ -251,6 +251,98 @@
             {
               "file": "client-report-pdf.jpg",
               "alt": "Erstellter Kundenbericht als PDF mit Unternehmensdaten, Projektinformationen und Aufgabenstatus"
+            }
+          ]
+        },
+        {
+          "slug": "e-signatures",
+          "icon": "pencil",
+          "tabLabel": "E-Signaturen",
+          "eyebrow": "Abnahme",
+          "title": "Kundenabnahme vor Ort, später überprüfbar",
+          "body": "Der Kunde unterschreibt den Arbeitsauftrag auf dem Gerät des Technikers oder über einen Link per E-Mail. Jedes signierte PDF trägt einen Fingerabdruck, den jeder prüfen kann.",
+          "features": [
+            "Gezeichnete Unterschrift auf dem Smartphone oder Tablet des Technikers",
+            "Oder einen Signierlink per E-Mail senden – ohne Konto",
+            "Eine öffentliche Seite bestätigt, ob ein PDF genau dem signierten entspricht"
+          ],
+          "shots": [
+            {
+              "file": "esign-signoff.jpg",
+              "alt": "Abnahmekarte mit dem Namen des Kunden und einer gezeichneten Unterschrift"
+            },
+            {
+              "file": "esign-verify.jpg",
+              "alt": "Prüfseite, die einen signierten Arbeitsauftrag mit Unterzeichner, Methode und Zeitpunkt bestätigt"
+            }
+          ]
+        },
+        {
+          "slug": "invoicing",
+          "icon": "scale",
+          "tabLabel": "Rechnungen",
+          "eyebrow": "Bezahlt werden",
+          "title": "Rechnungen aus der bereits erfassten Arbeit",
+          "body": "Genehmigte Zeit, Material und Fahrten in eine Rechnung übernehmen, mit lückenloser Nummerierung und Zahlungsreferenz ausstellen und Zahlungen beim Eingang erfassen.",
+          "features": [
+            "Nicht abgerechnete Zeit, Material und Fahrten je Projekt – auswählen, was abgerechnet wird",
+            "Umsatzsteuer je Position, lückenlose Rechnungsnummern und Zahlungsreferenzen",
+            "Zahlungen und Gutschriften je Rechnung nachverfolgt"
+          ],
+          "shots": [
+            {
+              "file": "invoices-list.jpg",
+              "alt": "Rechnungsliste mit Entwürfen, ausgestellten und bezahlten Rechnungen"
+            },
+            {
+              "file": "invoice-detail.jpg",
+              "alt": "Ausgestellte Rechnung mit Positionen, Umsatzsteuer und offenem Betrag"
+            }
+          ]
+        },
+        {
+          "slug": "inventory",
+          "icon": "briefcase",
+          "tabLabel": "Lager",
+          "eyebrow": "Lager & Fahrzeuge",
+          "title": "Wissen, was im Lager und in jedem Fahrzeug ist",
+          "body": "Der Bestand wird zum gleitenden Durchschnittspreis bewertet. Techniker entnehmen Material aus dem eigenen Fahrzeug, und es landet zum Verkaufspreis auf der Rechnung.",
+          "features": [
+            "Lager und Servicefahrzeuge mit Bestand und Wert je Standort",
+            "Mindest- und Höchstbestände ergeben eine fertige Nachfüllliste",
+            "Reservierungen, Inventuren und ein vollständiges Bewegungsjournal"
+          ],
+          "shots": [
+            {
+              "file": "inventory-stock.jpg",
+              "alt": "Bestand je Standort mit verfügbarer Menge, Durchschnittspreis und Wert"
+            },
+            {
+              "file": "inventory-restock.jpg",
+              "alt": "Nachfüllliste mit Fahrzeugartikeln unter Mindestbestand und vorgeschlagenen Umlagerungen"
+            }
+          ]
+        },
+        {
+          "slug": "fleet",
+          "icon": "world",
+          "tabLabel": "Fuhrpark",
+          "eyebrow": "Disposition",
+          "title": "Das Team auf der Karte sehen und den Nächsten schicken",
+          "body": "Techniker, die zustimmen, teilen ihren Standort nur, solange ein Auftrag läuft. Die Disposition sieht, wer wo ist, wer frei und am nächsten ist, und eine vorgeschlagene Tagesroute.",
+          "features": [
+            "Live-Karte mit heutigen Aufträgen und Technikern – freiwillig, nur während laufender Arbeit",
+            "Nächster verfügbarer Techniker, fehlende Qualifikationen werden markiert",
+            "Vorschläge für die Tagesroute; die Anfahrt zu jedem Auftrag wird für die Abrechnung erfasst"
+          ],
+          "shots": [
+            {
+              "file": "fleet-live-map.jpg",
+              "alt": "Live-Karte von Stockholm mit Technikern und heutigen Aufträgen"
+            },
+            {
+              "file": "fleet-dispatch.jpg",
+              "alt": "Liste der nächsten Techniker für einen offenen Auftrag neben Karte und Tagesroute"
             }
           ]
         },

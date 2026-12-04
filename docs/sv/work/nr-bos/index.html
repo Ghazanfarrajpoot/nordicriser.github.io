@@ -506,6 +506,50 @@
         </button>
         <button type="button"
                 role="tab"
+                id="nrb2-tab-nr-bos-e-signatures"
+                aria-controls="nrb2-panel-nr-bos-e-signatures"
+                aria-selected="false"
+                tabindex="-1"
+                data-nrb2-tab="e-signatures"
+                class="nrb2-tab">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20 4.6 16.2 15.3 5.5a1.7 1.7 0 0 1 2.4 0l1.8 1.8a1.7 1.7 0 0 1 0 2.4L8.8 19.4 4 20Z"/><path d="M13.7 7 17 10.3"/></svg>
+          <span class="nrb2-tab__label">E-signaturer</span>
+        </button>
+        <button type="button"
+                role="tab"
+                id="nrb2-tab-nr-bos-invoicing"
+                aria-controls="nrb2-panel-nr-bos-invoicing"
+                aria-selected="false"
+                tabindex="-1"
+                data-nrb2-tab="invoicing"
+                class="nrb2-tab">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M6 8h12M6 8l-3 6a3 3 0 0 0 6 0Zm12 0-3 6a3 3 0 0 0 6 0Z"/></svg>
+          <span class="nrb2-tab__label">Fakturering</span>
+        </button>
+        <button type="button"
+                role="tab"
+                id="nrb2-tab-nr-bos-inventory"
+                aria-controls="nrb2-panel-nr-bos-inventory"
+                aria-selected="false"
+                tabindex="-1"
+                data-nrb2-tab="inventory"
+                class="nrb2-tab">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7.5" width="18" height="12" rx="2"/><path d="M8 7.5V6a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v1.5"/><path d="M3 12.5h18"/></svg>
+          <span class="nrb2-tab__label">Lager</span>
+        </button>
+        <button type="button"
+                role="tab"
+                id="nrb2-tab-nr-bos-fleet"
+                aria-controls="nrb2-panel-nr-bos-fleet"
+                aria-selected="false"
+                tabindex="-1"
+                data-nrb2-tab="fleet"
+                class="nrb2-tab">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 9.5h17M3.5 14.5h17"/><path d="M12 3.5c2.5 2.3 3.8 5.2 3.8 8.5s-1.3 6.2-3.8 8.5c-2.5-2.3-3.8-5.2-3.8-8.5S9.5 5.8 12 3.5Z"/></svg>
+          <span class="nrb2-tab__label">Fordon</span>
+        </button>
+        <button type="button"
+                role="tab"
                 id="nrb2-tab-nr-bos-analytics"
                 aria-controls="nrb2-panel-nr-bos-analytics"
                 aria-selected="false"
@@ -612,8 +656,8 @@
             </figure>
             <figure class="nrb2-frame">
               <div class="nrb2-frame-bar"><i></i><i></i><i></i></div>
-              <img src="/assets/img/nr-bos/schedule-month.jpg" alt="Månadskalender som visar arbetsordrar schemalagda under september" loading="lazy" width="1568" height="710">
-              <figcaption>Månadskalender som visar arbetsordrar schemalagda under september</figcaption>
+              <img src="/assets/img/nr-bos/schedule-month.jpg" alt="Månadskalender med schemalagda arbetsordrar" loading="lazy" width="1568" height="710">
+              <figcaption>Månadskalender med schemalagda arbetsordrar</figcaption>
             </figure>
           </div>
         </div>
@@ -729,6 +773,114 @@
               <div class="nrb2-frame-bar"><i></i><i></i><i></i></div>
               <img src="/assets/img/nr-bos/client-report-pdf.jpg" alt="Genererad kundrapport-PDF med företagsuppgifter, projektinformation och uppgiftsstatus" loading="lazy" width="1568" height="710">
               <figcaption>Genererad kundrapport-PDF med företagsuppgifter, projektinformation och uppgiftsstatus</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div role="tabpanel"
+             id="nrb2-panel-nr-bos-e-signatures"
+             aria-labelledby="nrb2-tab-nr-bos-e-signatures"
+             data-nrb2-panel="e-signatures"
+             class="nrb2-panel"
+             tabindex="0">
+          <p class="nrb2-panel__eyebrow">Signering</p><span class="status-badge status-badge--available">Tillgänglig nu</span>
+          <h3 class="nrb2-panel__title">Kunden signerar på plats, kontrollerbart i efterhand</h3>
+          <p class="nrb2-panel__body">Kunden signerar arbetsordern på teknikerns enhet eller via en länk i e-post. Varje signerad PDF har ett fingeravtryck som vem som helst kan kontrollera.</p>
+          <ul class="nrb2-feat">
+            <li>Ritad signatur på teknikerns mobil eller surfplatta</li>
+            <li>Eller skicka en signeringslänk via e-post, utan konto</li>
+            <li>En publik sida visar om en PDF är exakt det som signerades</li>
+          </ul>
+          <div class="nrb2-shots n2">
+            <figure class="nrb2-frame">
+              <div class="nrb2-frame-bar"><i></i><i></i><i></i></div>
+              <img src="/assets/img/nr-bos/esign-signoff.jpg" alt="Kundsignering med kundens namn och en ritad signatur" loading="lazy" width="1568" height="710">
+              <figcaption>Kundsignering med kundens namn och en ritad signatur</figcaption>
+            </figure>
+            <figure class="nrb2-frame">
+              <div class="nrb2-frame-bar"><i></i><i></i><i></i></div>
+              <img src="/assets/img/nr-bos/esign-verify.jpg" alt="Kontrollsida som bekräftar en signerad arbetsorder med signerare, metod och tid" loading="lazy" width="1568" height="710">
+              <figcaption>Kontrollsida som bekräftar en signerad arbetsorder med signerare, metod och tid</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div role="tabpanel"
+             id="nrb2-panel-nr-bos-invoicing"
+             aria-labelledby="nrb2-tab-nr-bos-invoicing"
+             data-nrb2-panel="invoicing"
+             class="nrb2-panel"
+             tabindex="0">
+          <p class="nrb2-panel__eyebrow">Få betalt</p><span class="status-badge status-badge--available">Tillgänglig nu</span>
+          <h3 class="nrb2-panel__title">Fakturor byggda på det arbete ni redan har registrerat</h3>
+          <p class="nrb2-panel__body">Hämta godkänd tid, material och resor till en faktura, utfärda den med obruten nummerserie och OCR-nummer och registrera betalningar när de kommer in.</p>
+          <ul class="nrb2-feat">
+            <li>Ofakturerad tid, material och resor per projekt — välj vad som ska faktureras</li>
+            <li>Moms per rad, obruten fakturanumrering och OCR-nummer</li>
+            <li>Betalningar och kreditfakturor kopplade till varje faktura</li>
+          </ul>
+          <div class="nrb2-shots n2">
+            <figure class="nrb2-frame">
+              <div class="nrb2-frame-bar"><i></i><i></i><i></i></div>
+              <img src="/assets/img/nr-bos/invoices-list.jpg" alt="Fakturalista med utkast, utfärdade och betalda fakturor" loading="lazy" width="1568" height="710">
+              <figcaption>Fakturalista med utkast, utfärdade och betalda fakturor</figcaption>
+            </figure>
+            <figure class="nrb2-frame">
+              <div class="nrb2-frame-bar"><i></i><i></i><i></i></div>
+              <img src="/assets/img/nr-bos/invoice-detail.jpg" alt="Utfärdad faktura med rader, moms och kvarstående belopp" loading="lazy" width="1568" height="710">
+              <figcaption>Utfärdad faktura med rader, moms och kvarstående belopp</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div role="tabpanel"
+             id="nrb2-panel-nr-bos-inventory"
+             aria-labelledby="nrb2-tab-nr-bos-inventory"
+             data-nrb2-panel="inventory"
+             class="nrb2-panel"
+             tabindex="0">
+          <p class="nrb2-panel__eyebrow">Lager &amp; bilar</p><span class="status-badge status-badge--available">Tillgänglig nu</span>
+          <h3 class="nrb2-panel__title">Koll på vad som finns i lagret och i varje servicebil</h3>
+          <p class="nrb2-panel__body">Lagret värderas till glidande medelpris. Teknikerna tar material ur sin egen bil på jobbet, och det hamnar på fakturan till försäljningspris.</p>
+          <ul class="nrb2-feat">
+            <li>Lager och servicebilar med saldo och värde per plats</li>
+            <li>Min- och maxnivåer ger en färdig påfyllningslista</li>
+            <li>Reservationer, inventering och en fullständig rörelselogg</li>
+          </ul>
+          <div class="nrb2-shots n2">
+            <figure class="nrb2-frame">
+              <div class="nrb2-frame-bar"><i></i><i></i><i></i></div>
+              <img src="/assets/img/nr-bos/inventory-stock.jpg" alt="Lagersaldo per plats med tillgängligt antal, medelpris och värde" loading="lazy" width="1568" height="710">
+              <figcaption>Lagersaldo per plats med tillgängligt antal, medelpris och värde</figcaption>
+            </figure>
+            <figure class="nrb2-frame">
+              <div class="nrb2-frame-bar"><i></i><i></i><i></i></div>
+              <img src="/assets/img/nr-bos/inventory-restock.jpg" alt="Påfyllningslista med bilartiklar under miniminivå och föreslagna förflyttningar" loading="lazy" width="1568" height="710">
+              <figcaption>Påfyllningslista med bilartiklar under miniminivå och föreslagna förflyttningar</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div role="tabpanel"
+             id="nrb2-panel-nr-bos-fleet"
+             aria-labelledby="nrb2-tab-nr-bos-fleet"
+             data-nrb2-panel="fleet"
+             class="nrb2-panel"
+             tabindex="0">
+          <p class="nrb2-panel__eyebrow">Utskick</p><span class="status-badge status-badge--available">Tillgänglig nu</span>
+          <h3 class="nrb2-panel__title">Se teamet på kartan och skicka den som är närmast</h3>
+          <p class="nrb2-panel__body">Tekniker som har sagt ja delar sin position bara medan ett jobb pågår. Arbetsledningen ser vem som är var, vem som är ledig och närmast, och ett förslag på dagens rutt.</p>
+          <ul class="nrb2-feat">
+            <li>Livekarta med dagens jobb och tekniker — frivilligt, bara under pågående arbete</li>
+            <li>Närmaste lediga tekniker, med saknade kompetenser markerade</li>
+            <li>Förslag på dagens rutt, och resan till varje jobb loggas för fakturering</li>
+          </ul>
+          <div class="nrb2-shots n2">
+            <figure class="nrb2-frame">
+              <div class="nrb2-frame-bar"><i></i><i></i><i></i></div>
+              <img src="/assets/img/nr-bos/fleet-live-map.jpg" alt="Livekarta över Stockholm med tekniker och dagens jobb" loading="lazy" width="1568" height="710">
+              <figcaption>Livekarta över Stockholm med tekniker och dagens jobb</figcaption>
+            </figure>
+            <figure class="nrb2-frame">
+              <div class="nrb2-frame-bar"><i></i><i></i><i></i></div>
+              <img src="/assets/img/nr-bos/fleet-dispatch.jpg" alt="Lista över närmaste tekniker för ett obemannat jobb, bredvid kartan och dagens rutt" loading="lazy" width="1568" height="710">
+              <figcaption>Lista över närmaste tekniker för ett obemannat jobb, bredvid kartan och dagens rutt</figcaption>
             </figure>
           </div>
         </div>

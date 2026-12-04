@@ -506,6 +506,50 @@
         </button>
         <button type="button"
                 role="tab"
+                id="nrb2-tab-nr-bos-e-signatures"
+                aria-controls="nrb2-panel-nr-bos-e-signatures"
+                aria-selected="false"
+                tabindex="-1"
+                data-nrb2-tab="e-signatures"
+                class="nrb2-tab">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20 4.6 16.2 15.3 5.5a1.7 1.7 0 0 1 2.4 0l1.8 1.8a1.7 1.7 0 0 1 0 2.4L8.8 19.4 4 20Z"/><path d="M13.7 7 17 10.3"/></svg>
+          <span class="nrb2-tab__label">E-handtekeningen</span>
+        </button>
+        <button type="button"
+                role="tab"
+                id="nrb2-tab-nr-bos-invoicing"
+                aria-controls="nrb2-panel-nr-bos-invoicing"
+                aria-selected="false"
+                tabindex="-1"
+                data-nrb2-tab="invoicing"
+                class="nrb2-tab">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M6 8h12M6 8l-3 6a3 3 0 0 0 6 0Zm12 0-3 6a3 3 0 0 0 6 0Z"/></svg>
+          <span class="nrb2-tab__label">Facturatie</span>
+        </button>
+        <button type="button"
+                role="tab"
+                id="nrb2-tab-nr-bos-inventory"
+                aria-controls="nrb2-panel-nr-bos-inventory"
+                aria-selected="false"
+                tabindex="-1"
+                data-nrb2-tab="inventory"
+                class="nrb2-tab">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7.5" width="18" height="12" rx="2"/><path d="M8 7.5V6a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v1.5"/><path d="M3 12.5h18"/></svg>
+          <span class="nrb2-tab__label">Voorraad</span>
+        </button>
+        <button type="button"
+                role="tab"
+                id="nrb2-tab-nr-bos-fleet"
+                aria-controls="nrb2-panel-nr-bos-fleet"
+                aria-selected="false"
+                tabindex="-1"
+                data-nrb2-tab="fleet"
+                class="nrb2-tab">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 9.5h17M3.5 14.5h17"/><path d="M12 3.5c2.5 2.3 3.8 5.2 3.8 8.5s-1.3 6.2-3.8 8.5c-2.5-2.3-3.8-5.2-3.8-8.5S9.5 5.8 12 3.5Z"/></svg>
+          <span class="nrb2-tab__label">Wagenpark</span>
+        </button>
+        <button type="button"
+                role="tab"
                 id="nrb2-tab-nr-bos-analytics"
                 aria-controls="nrb2-panel-nr-bos-analytics"
                 aria-selected="false"
@@ -612,8 +656,8 @@
             </figure>
             <figure class="nrb2-frame">
               <div class="nrb2-frame-bar"><i></i><i></i><i></i></div>
-              <img src="/assets/img/nr-bos/schedule-month.jpg" alt="Maandkalender met werkorders die in september zijn ingepland" loading="lazy" width="1568" height="710">
-              <figcaption>Maandkalender met werkorders die in september zijn ingepland</figcaption>
+              <img src="/assets/img/nr-bos/schedule-month.jpg" alt="Maandkalender met ingeplande werkorders" loading="lazy" width="1568" height="710">
+              <figcaption>Maandkalender met ingeplande werkorders</figcaption>
             </figure>
           </div>
         </div>
@@ -729,6 +773,114 @@
               <div class="nrb2-frame-bar"><i></i><i></i><i></i></div>
               <img src="/assets/img/nr-bos/client-report-pdf.jpg" alt="Gegenereerd klantrapport als pdf met bedrijfsgegevens, projectinformatie en taakstatus" loading="lazy" width="1568" height="710">
               <figcaption>Gegenereerd klantrapport als pdf met bedrijfsgegevens, projectinformatie en taakstatus</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div role="tabpanel"
+             id="nrb2-panel-nr-bos-e-signatures"
+             aria-labelledby="nrb2-tab-nr-bos-e-signatures"
+             data-nrb2-panel="e-signatures"
+             class="nrb2-panel"
+             tabindex="0">
+          <p class="nrb2-panel__eyebrow">Oplevering</p>
+          <h3 class="nrb2-panel__title">Klant tekent ter plaatse, achteraf controleerbaar</h3>
+          <p class="nrb2-panel__body">De klant ondertekent de werkorder op het apparaat van de monteur of via een link per e-mail. Elke ondertekende pdf heeft een vingerafdruk die iedereen kan controleren.</p>
+          <ul class="nrb2-feat">
+            <li>Getekende handtekening op de telefoon of tablet van de monteur</li>
+            <li>Of stuur een ondertekeningslink per e-mail, zonder account</li>
+            <li>Een openbare pagina bevestigt of een pdf precies is wat er ondertekend werd</li>
+          </ul>
+          <div class="nrb2-shots n2">
+            <figure class="nrb2-frame">
+              <div class="nrb2-frame-bar"><i></i><i></i><i></i></div>
+              <img src="/assets/img/nr-bos/esign-signoff.jpg" alt="Opleveringskaart met de naam van de klant en een getekende handtekening" loading="lazy" width="1568" height="710">
+              <figcaption>Opleveringskaart met de naam van de klant en een getekende handtekening</figcaption>
+            </figure>
+            <figure class="nrb2-frame">
+              <div class="nrb2-frame-bar"><i></i><i></i><i></i></div>
+              <img src="/assets/img/nr-bos/esign-verify.jpg" alt="Controlepagina die een ondertekende werkorder bevestigt, met ondertekenaar, methode en tijd" loading="lazy" width="1568" height="710">
+              <figcaption>Controlepagina die een ondertekende werkorder bevestigt, met ondertekenaar, methode en tijd</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div role="tabpanel"
+             id="nrb2-panel-nr-bos-invoicing"
+             aria-labelledby="nrb2-tab-nr-bos-invoicing"
+             data-nrb2-panel="invoicing"
+             class="nrb2-panel"
+             tabindex="0">
+          <p class="nrb2-panel__eyebrow">Betaald krijgen</p>
+          <h3 class="nrb2-panel__title">Facturen op basis van het werk dat al is vastgelegd</h3>
+          <p class="nrb2-panel__body">Neem goedgekeurde uren, materiaal en reizen over in een factuur, verstuur die met doorlopende nummering en betalingskenmerk en registreer betalingen zodra ze binnenkomen.</p>
+          <ul class="nrb2-feat">
+            <li>Niet-gefactureerde uren, materiaal en reizen per project: kies wat je factureert</li>
+            <li>Btw per regel, doorlopende factuurnummers en betalingskenmerken</li>
+            <li>Betalingen en creditnota’s per factuur bijgehouden</li>
+          </ul>
+          <div class="nrb2-shots n2">
+            <figure class="nrb2-frame">
+              <div class="nrb2-frame-bar"><i></i><i></i><i></i></div>
+              <img src="/assets/img/nr-bos/invoices-list.jpg" alt="Factuuroverzicht met concepten, verstuurde en betaalde facturen" loading="lazy" width="1568" height="710">
+              <figcaption>Factuuroverzicht met concepten, verstuurde en betaalde facturen</figcaption>
+            </figure>
+            <figure class="nrb2-frame">
+              <div class="nrb2-frame-bar"><i></i><i></i><i></i></div>
+              <img src="/assets/img/nr-bos/invoice-detail.jpg" alt="Verstuurde factuur met regels, btw en openstaand bedrag" loading="lazy" width="1568" height="710">
+              <figcaption>Verstuurde factuur met regels, btw en openstaand bedrag</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div role="tabpanel"
+             id="nrb2-panel-nr-bos-inventory"
+             aria-labelledby="nrb2-tab-nr-bos-inventory"
+             data-nrb2-panel="inventory"
+             class="nrb2-panel"
+             tabindex="0">
+          <p class="nrb2-panel__eyebrow">Magazijn &amp; bussen</p>
+          <h3 class="nrb2-panel__title">Weten wat er in het magazijn en in elke bus ligt</h3>
+          <p class="nrb2-panel__body">Voorraad wordt gewaardeerd tegen voortschrijdend gemiddelde kostprijs. Monteurs gebruiken materiaal uit hun eigen bus en het komt tegen verkoopprijs op de factuur.</p>
+          <ul class="nrb2-feat">
+            <li>Magazijnen en bussen, met voorraad en waarde per locatie</li>
+            <li>Minimum- en maximumniveaus leveren een kant-en-klare aanvullijst</li>
+            <li>Reserveringen, tellingen en een volledig mutatieoverzicht</li>
+          </ul>
+          <div class="nrb2-shots n2">
+            <figure class="nrb2-frame">
+              <div class="nrb2-frame-bar"><i></i><i></i><i></i></div>
+              <img src="/assets/img/nr-bos/inventory-stock.jpg" alt="Voorraad per locatie met beschikbaar aantal, gemiddelde kostprijs en waarde" loading="lazy" width="1568" height="710">
+              <figcaption>Voorraad per locatie met beschikbaar aantal, gemiddelde kostprijs en waarde</figcaption>
+            </figure>
+            <figure class="nrb2-frame">
+              <div class="nrb2-frame-bar"><i></i><i></i><i></i></div>
+              <img src="/assets/img/nr-bos/inventory-restock.jpg" alt="Aanvullijst met busartikelen onder het minimum en voorgestelde verplaatsingen" loading="lazy" width="1568" height="710">
+              <figcaption>Aanvullijst met busartikelen onder het minimum en voorgestelde verplaatsingen</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div role="tabpanel"
+             id="nrb2-panel-nr-bos-fleet"
+             aria-labelledby="nrb2-tab-nr-bos-fleet"
+             data-nrb2-panel="fleet"
+             class="nrb2-panel"
+             tabindex="0">
+          <p class="nrb2-panel__eyebrow">Planning</p>
+          <h3 class="nrb2-panel__title">Zie je team op de kaart en stuur de dichtstbijzijnde</h3>
+          <p class="nrb2-panel__body">Monteurs die toestemming geven delen hun locatie alleen terwijl een klus loopt. De planner ziet wie waar is, wie vrij en het dichtstbij is, en een voorgestelde route voor de dag.</p>
+          <ul class="nrb2-feat">
+            <li>Live kaart met de klussen en monteurs van vandaag — vrijwillig, alleen tijdens het werk</li>
+            <li>Dichtstbijzijnde beschikbare monteur, ontbrekende vaardigheden gemarkeerd</li>
+            <li>Voorgestelde dagroute, en de rit naar elke klus vastgelegd voor facturatie</li>
+          </ul>
+          <div class="nrb2-shots n2">
+            <figure class="nrb2-frame">
+              <div class="nrb2-frame-bar"><i></i><i></i><i></i></div>
+              <img src="/assets/img/nr-bos/fleet-live-map.jpg" alt="Live kaart van Stockholm met monteurs en de klussen van vandaag" loading="lazy" width="1568" height="710">
+              <figcaption>Live kaart van Stockholm met monteurs en de klussen van vandaag</figcaption>
+            </figure>
+            <figure class="nrb2-frame">
+              <div class="nrb2-frame-bar"><i></i><i></i><i></i></div>
+              <img src="/assets/img/nr-bos/fleet-dispatch.jpg" alt="Lijst met dichtstbijzijnde monteurs voor een open klus, naast de kaart en dagroute" loading="lazy" width="1568" height="710">
+              <figcaption>Lijst met dichtstbijzijnde monteurs voor een open klus, naast de kaart en dagroute</figcaption>
             </figure>
           </div>
         </div>

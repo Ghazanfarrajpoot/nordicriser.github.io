@@ -168,7 +168,7 @@
             },
             {
               "file": "schedule-month.jpg",
-              "alt": "Month calendar showing work orders scheduled across September"
+              "alt": "Month calendar showing scheduled work orders"
             }
           ]
         },
@@ -257,6 +257,98 @@
             {
               "file": "client-report-pdf.jpg",
               "alt": "Generated client report PDF showing company details, project information, and task status"
+            }
+          ]
+        },
+        {
+          "slug": "e-signatures",
+          "icon": "pencil",
+          "tabLabel": "E-signatures",
+          "eyebrow": "Sign-off",
+          "title": "Customer sign-off on site, checkable later",
+          "body": "The customer signs the work order on the technician's device or through an emailed link. Every signed PDF carries a fingerprint that anyone can check.",
+          "features": [
+            "A drawn signature on the technician's phone or tablet",
+            "Or send a signing link by email, with no account needed",
+            "A public page confirms whether a PDF is exactly what was signed"
+          ],
+          "shots": [
+            {
+              "file": "esign-signoff.jpg",
+              "alt": "Customer sign-off card with the customer's name and a drawn signature"
+            },
+            {
+              "file": "esign-verify.jpg",
+              "alt": "Verification page confirming a signed work order, with signer, method and time"
+            }
+          ]
+        },
+        {
+          "slug": "invoicing",
+          "icon": "scale",
+          "tabLabel": "Invoicing",
+          "eyebrow": "Get Paid",
+          "title": "Invoices built from the work you've already logged",
+          "body": "Pull approved time, material and travel into an invoice, issue it with gap-free numbering and an OCR reference, and record payments as they arrive.",
+          "features": [
+            "Unbilled time, material and travel listed per project — pick what to bill",
+            "VAT per line, gap-free invoice numbers and OCR references",
+            "Payments and credit notes tracked against each invoice"
+          ],
+          "shots": [
+            {
+              "file": "invoices-list.jpg",
+              "alt": "Invoice list with draft, issued and paid invoices"
+            },
+            {
+              "file": "invoice-detail.jpg",
+              "alt": "Issued invoice with lines, VAT and the amount outstanding"
+            }
+          ]
+        },
+        {
+          "slug": "inventory",
+          "icon": "briefcase",
+          "tabLabel": "Inventory",
+          "eyebrow": "Stock & Vans",
+          "title": "Know what's in the warehouse and in every van",
+          "body": "Stock is valued at moving average cost. Technicians use material from their own van on a job, and it lands on the invoice at sale price.",
+          "features": [
+            "Warehouses and vans, with levels and value per location",
+            "Minimum and maximum levels drive a ready-made restock list",
+            "Reservations, stock counts and a full movement ledger"
+          ],
+          "shots": [
+            {
+              "file": "inventory-stock.jpg",
+              "alt": "Stock levels per location with available quantity, average cost and value"
+            },
+            {
+              "file": "inventory-restock.jpg",
+              "alt": "Restock list of van items below their minimum, with suggested transfers"
+            }
+          ]
+        },
+        {
+          "slug": "fleet",
+          "icon": "world",
+          "tabLabel": "Fleet",
+          "eyebrow": "Dispatch",
+          "title": "See your crew on the map and send the nearest one",
+          "body": "Technicians who opt in share their position only while a job is in progress. Dispatch sees who's where, who's free and closest, and a suggested route for the day.",
+          "features": [
+            "Live map of today's jobs and technicians — opt-in, during active work only",
+            "Nearest available technician, with missing skills flagged",
+            "Day-route suggestions, and the drive to each job logged for billing"
+          ],
+          "shots": [
+            {
+              "file": "fleet-live-map.jpg",
+              "alt": "Live map of Stockholm with technicians and today's jobs"
+            },
+            {
+              "file": "fleet-dispatch.jpg",
+              "alt": "Nearest-technician list for an open job, beside the map and day route"
             }
           ]
         },

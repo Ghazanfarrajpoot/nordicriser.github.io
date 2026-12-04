@@ -162,7 +162,7 @@
             },
             {
               "file": "schedule-month.jpg",
-              "alt": "Calendrier mensuel montrant les ordres de travail planifiés en septembre"
+              "alt": "Calendrier mensuel des ordres de travail planifiés"
             }
           ]
         },
@@ -251,6 +251,98 @@
             {
               "file": "client-report-pdf.jpg",
               "alt": "Rapport client PDF généré avec les informations de l’entreprise, du projet et l’état des tâches"
+            }
+          ]
+        },
+        {
+          "slug": "e-signatures",
+          "icon": "pencil",
+          "tabLabel": "Signature électronique",
+          "eyebrow": "Réception",
+          "title": "Signature du client sur place, vérifiable ensuite",
+          "body": "Le client signe l'ordre de travail sur l'appareil du technicien ou via un lien envoyé par e-mail. Chaque PDF signé porte une empreinte que chacun peut vérifier.",
+          "features": [
+            "Signature manuscrite sur le téléphone ou la tablette du technicien",
+            "Ou envoyez un lien de signature par e-mail, sans compte",
+            "Une page publique confirme si un PDF est exactement celui qui a été signé"
+          ],
+          "shots": [
+            {
+              "file": "esign-signoff.jpg",
+              "alt": "Carte de réception avec le nom du client et une signature manuscrite"
+            },
+            {
+              "file": "esign-verify.jpg",
+              "alt": "Page de vérification confirmant un ordre signé : signataire, méthode et heure"
+            }
+          ]
+        },
+        {
+          "slug": "invoicing",
+          "icon": "scale",
+          "tabLabel": "Facturation",
+          "eyebrow": "Être payé",
+          "title": "Des factures construites à partir du travail déjà saisi",
+          "body": "Reprenez dans une facture le temps validé, le matériel et les déplacements, émettez-la avec une numérotation continue et une référence de paiement, puis enregistrez les paiements à leur arrivée.",
+          "features": [
+            "Temps, matériel et déplacements non facturés par projet : choisissez quoi facturer",
+            "TVA par ligne, numérotation sans trou et références de paiement",
+            "Paiements et avoirs suivis pour chaque facture"
+          ],
+          "shots": [
+            {
+              "file": "invoices-list.jpg",
+              "alt": "Liste des factures : brouillons, émises et payées"
+            },
+            {
+              "file": "invoice-detail.jpg",
+              "alt": "Facture émise avec lignes, TVA et montant restant dû"
+            }
+          ]
+        },
+        {
+          "slug": "inventory",
+          "icon": "briefcase",
+          "tabLabel": "Stock",
+          "eyebrow": "Stock et véhicules",
+          "title": "Savoir ce qu'il y a à l'entrepôt et dans chaque véhicule",
+          "body": "Le stock est valorisé au coût moyen pondéré. Les techniciens utilisent le matériel de leur propre véhicule sur le chantier, et il arrive sur la facture au prix de vente.",
+          "features": [
+            "Entrepôts et véhicules, avec niveaux et valeur par emplacement",
+            "Les seuils minimum et maximum produisent une liste de réapprovisionnement prête",
+            "Réservations, inventaires et journal complet des mouvements"
+          ],
+          "shots": [
+            {
+              "file": "inventory-stock.jpg",
+              "alt": "Niveaux de stock par emplacement : quantité disponible, coût moyen et valeur"
+            },
+            {
+              "file": "inventory-restock.jpg",
+              "alt": "Liste de réapprovisionnement des articles de véhicule sous le minimum, avec transferts suggérés"
+            }
+          ]
+        },
+        {
+          "slug": "fleet",
+          "icon": "world",
+          "tabLabel": "Flotte",
+          "eyebrow": "Répartition",
+          "title": "Voir l'équipe sur la carte et envoyer le plus proche",
+          "body": "Les techniciens qui l'acceptent partagent leur position uniquement pendant une intervention en cours. Le répartiteur voit qui est où, qui est libre et le plus proche, et un itinéraire suggéré pour la journée.",
+          "features": [
+            "Carte en direct des interventions et techniciens du jour — sur accord, pendant le travail uniquement",
+            "Technicien disponible le plus proche, compétences manquantes signalées",
+            "Suggestions d'itinéraire et trajet vers chaque intervention enregistré pour la facturation"
+          ],
+          "shots": [
+            {
+              "file": "fleet-live-map.jpg",
+              "alt": "Carte en direct de Stockholm avec les techniciens et les interventions du jour"
+            },
+            {
+              "file": "fleet-dispatch.jpg",
+              "alt": "Liste des techniciens les plus proches pour une intervention non attribuée, à côté de la carte et de l'itinéraire"
             }
           ]
         },

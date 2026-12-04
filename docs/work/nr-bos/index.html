@@ -506,6 +506,50 @@
         </button>
         <button type="button"
                 role="tab"
+                id="nrb2-tab-nr-bos-e-signatures"
+                aria-controls="nrb2-panel-nr-bos-e-signatures"
+                aria-selected="false"
+                tabindex="-1"
+                data-nrb2-tab="e-signatures"
+                class="nrb2-tab">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20 4.6 16.2 15.3 5.5a1.7 1.7 0 0 1 2.4 0l1.8 1.8a1.7 1.7 0 0 1 0 2.4L8.8 19.4 4 20Z"/><path d="M13.7 7 17 10.3"/></svg>
+          <span class="nrb2-tab__label">E-signatures</span>
+        </button>
+        <button type="button"
+                role="tab"
+                id="nrb2-tab-nr-bos-invoicing"
+                aria-controls="nrb2-panel-nr-bos-invoicing"
+                aria-selected="false"
+                tabindex="-1"
+                data-nrb2-tab="invoicing"
+                class="nrb2-tab">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M6 8h12M6 8l-3 6a3 3 0 0 0 6 0Zm12 0-3 6a3 3 0 0 0 6 0Z"/></svg>
+          <span class="nrb2-tab__label">Invoicing</span>
+        </button>
+        <button type="button"
+                role="tab"
+                id="nrb2-tab-nr-bos-inventory"
+                aria-controls="nrb2-panel-nr-bos-inventory"
+                aria-selected="false"
+                tabindex="-1"
+                data-nrb2-tab="inventory"
+                class="nrb2-tab">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7.5" width="18" height="12" rx="2"/><path d="M8 7.5V6a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v1.5"/><path d="M3 12.5h18"/></svg>
+          <span class="nrb2-tab__label">Inventory</span>
+        </button>
+        <button type="button"
+                role="tab"
+                id="nrb2-tab-nr-bos-fleet"
+                aria-controls="nrb2-panel-nr-bos-fleet"
+                aria-selected="false"
+                tabindex="-1"
+                data-nrb2-tab="fleet"
+                class="nrb2-tab">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 9.5h17M3.5 14.5h17"/><path d="M12 3.5c2.5 2.3 3.8 5.2 3.8 8.5s-1.3 6.2-3.8 8.5c-2.5-2.3-3.8-5.2-3.8-8.5S9.5 5.8 12 3.5Z"/></svg>
+          <span class="nrb2-tab__label">Fleet</span>
+        </button>
+        <button type="button"
+                role="tab"
                 id="nrb2-tab-nr-bos-analytics"
                 aria-controls="nrb2-panel-nr-bos-analytics"
                 aria-selected="false"
@@ -612,8 +656,8 @@
             </figure>
             <figure class="nrb2-frame">
               <div class="nrb2-frame-bar"><i></i><i></i><i></i></div>
-              <img src="/assets/img/nr-bos/schedule-month.jpg" alt="Month calendar showing work orders scheduled across September" loading="lazy" width="1568" height="710">
-              <figcaption>Month calendar showing work orders scheduled across September</figcaption>
+              <img src="/assets/img/nr-bos/schedule-month.jpg" alt="Month calendar showing scheduled work orders" loading="lazy" width="1568" height="710">
+              <figcaption>Month calendar showing scheduled work orders</figcaption>
             </figure>
           </div>
         </div>
@@ -729,6 +773,114 @@
               <div class="nrb2-frame-bar"><i></i><i></i><i></i></div>
               <img src="/assets/img/nr-bos/client-report-pdf.jpg" alt="Generated client report PDF showing company details, project information, and task status" loading="lazy" width="1568" height="710">
               <figcaption>Generated client report PDF showing company details, project information, and task status</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div role="tabpanel"
+             id="nrb2-panel-nr-bos-e-signatures"
+             aria-labelledby="nrb2-tab-nr-bos-e-signatures"
+             data-nrb2-panel="e-signatures"
+             class="nrb2-panel"
+             tabindex="0">
+          <p class="nrb2-panel__eyebrow">Sign-off</p><span class="status-badge status-badge--available">Available Now</span>
+          <h3 class="nrb2-panel__title">Customer sign-off on site, checkable later</h3>
+          <p class="nrb2-panel__body">The customer signs the work order on the technician&#39;s device or through an emailed link. Every signed PDF carries a fingerprint that anyone can check.</p>
+          <ul class="nrb2-feat">
+            <li>A drawn signature on the technician&#39;s phone or tablet</li>
+            <li>Or send a signing link by email, with no account needed</li>
+            <li>A public page confirms whether a PDF is exactly what was signed</li>
+          </ul>
+          <div class="nrb2-shots n2">
+            <figure class="nrb2-frame">
+              <div class="nrb2-frame-bar"><i></i><i></i><i></i></div>
+              <img src="/assets/img/nr-bos/esign-signoff.jpg" alt="Customer sign-off card with the customer&#39;s name and a drawn signature" loading="lazy" width="1568" height="710">
+              <figcaption>Customer sign-off card with the customer&#39;s name and a drawn signature</figcaption>
+            </figure>
+            <figure class="nrb2-frame">
+              <div class="nrb2-frame-bar"><i></i><i></i><i></i></div>
+              <img src="/assets/img/nr-bos/esign-verify.jpg" alt="Verification page confirming a signed work order, with signer, method and time" loading="lazy" width="1568" height="710">
+              <figcaption>Verification page confirming a signed work order, with signer, method and time</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div role="tabpanel"
+             id="nrb2-panel-nr-bos-invoicing"
+             aria-labelledby="nrb2-tab-nr-bos-invoicing"
+             data-nrb2-panel="invoicing"
+             class="nrb2-panel"
+             tabindex="0">
+          <p class="nrb2-panel__eyebrow">Get Paid</p><span class="status-badge status-badge--available">Available Now</span>
+          <h3 class="nrb2-panel__title">Invoices built from the work you&#39;ve already logged</h3>
+          <p class="nrb2-panel__body">Pull approved time, material and travel into an invoice, issue it with gap-free numbering and an OCR reference, and record payments as they arrive.</p>
+          <ul class="nrb2-feat">
+            <li>Unbilled time, material and travel listed per project — pick what to bill</li>
+            <li>VAT per line, gap-free invoice numbers and OCR references</li>
+            <li>Payments and credit notes tracked against each invoice</li>
+          </ul>
+          <div class="nrb2-shots n2">
+            <figure class="nrb2-frame">
+              <div class="nrb2-frame-bar"><i></i><i></i><i></i></div>
+              <img src="/assets/img/nr-bos/invoices-list.jpg" alt="Invoice list with draft, issued and paid invoices" loading="lazy" width="1568" height="710">
+              <figcaption>Invoice list with draft, issued and paid invoices</figcaption>
+            </figure>
+            <figure class="nrb2-frame">
+              <div class="nrb2-frame-bar"><i></i><i></i><i></i></div>
+              <img src="/assets/img/nr-bos/invoice-detail.jpg" alt="Issued invoice with lines, VAT and the amount outstanding" loading="lazy" width="1568" height="710">
+              <figcaption>Issued invoice with lines, VAT and the amount outstanding</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div role="tabpanel"
+             id="nrb2-panel-nr-bos-inventory"
+             aria-labelledby="nrb2-tab-nr-bos-inventory"
+             data-nrb2-panel="inventory"
+             class="nrb2-panel"
+             tabindex="0">
+          <p class="nrb2-panel__eyebrow">Stock &amp; Vans</p><span class="status-badge status-badge--available">Available Now</span>
+          <h3 class="nrb2-panel__title">Know what&#39;s in the warehouse and in every van</h3>
+          <p class="nrb2-panel__body">Stock is valued at moving average cost. Technicians use material from their own van on a job, and it lands on the invoice at sale price.</p>
+          <ul class="nrb2-feat">
+            <li>Warehouses and vans, with levels and value per location</li>
+            <li>Minimum and maximum levels drive a ready-made restock list</li>
+            <li>Reservations, stock counts and a full movement ledger</li>
+          </ul>
+          <div class="nrb2-shots n2">
+            <figure class="nrb2-frame">
+              <div class="nrb2-frame-bar"><i></i><i></i><i></i></div>
+              <img src="/assets/img/nr-bos/inventory-stock.jpg" alt="Stock levels per location with available quantity, average cost and value" loading="lazy" width="1568" height="710">
+              <figcaption>Stock levels per location with available quantity, average cost and value</figcaption>
+            </figure>
+            <figure class="nrb2-frame">
+              <div class="nrb2-frame-bar"><i></i><i></i><i></i></div>
+              <img src="/assets/img/nr-bos/inventory-restock.jpg" alt="Restock list of van items below their minimum, with suggested transfers" loading="lazy" width="1568" height="710">
+              <figcaption>Restock list of van items below their minimum, with suggested transfers</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div role="tabpanel"
+             id="nrb2-panel-nr-bos-fleet"
+             aria-labelledby="nrb2-tab-nr-bos-fleet"
+             data-nrb2-panel="fleet"
+             class="nrb2-panel"
+             tabindex="0">
+          <p class="nrb2-panel__eyebrow">Dispatch</p><span class="status-badge status-badge--available">Available Now</span>
+          <h3 class="nrb2-panel__title">See your crew on the map and send the nearest one</h3>
+          <p class="nrb2-panel__body">Technicians who opt in share their position only while a job is in progress. Dispatch sees who&#39;s where, who&#39;s free and closest, and a suggested route for the day.</p>
+          <ul class="nrb2-feat">
+            <li>Live map of today&#39;s jobs and technicians — opt-in, during active work only</li>
+            <li>Nearest available technician, with missing skills flagged</li>
+            <li>Day-route suggestions, and the drive to each job logged for billing</li>
+          </ul>
+          <div class="nrb2-shots n2">
+            <figure class="nrb2-frame">
+              <div class="nrb2-frame-bar"><i></i><i></i><i></i></div>
+              <img src="/assets/img/nr-bos/fleet-live-map.jpg" alt="Live map of Stockholm with technicians and today&#39;s jobs" loading="lazy" width="1568" height="710">
+              <figcaption>Live map of Stockholm with technicians and today&#39;s jobs</figcaption>
+            </figure>
+            <figure class="nrb2-frame">
+              <div class="nrb2-frame-bar"><i></i><i></i><i></i></div>
+              <img src="/assets/img/nr-bos/fleet-dispatch.jpg" alt="Nearest-technician list for an open job, beside the map and day route" loading="lazy" width="1568" height="710">
+              <figcaption>Nearest-technician list for an open job, beside the map and day route</figcaption>
             </figure>
           </div>
         </div>

@@ -162,7 +162,7 @@
             },
             {
               "file": "schedule-month.jpg",
-              "alt": "Kalendarz miesięczny ze zleceniami roboczymi zaplanowanymi na wrzesień"
+              "alt": "Kalendarz miesięczny z zaplanowanymi zleceniami pracy"
             }
           ]
         },
@@ -251,6 +251,98 @@
             {
               "file": "client-report-pdf.jpg",
               "alt": "Wygenerowany raport PDF dla klienta z danymi firmy, informacjami o projekcie i statusem zadań"
+            }
+          ]
+        },
+        {
+          "slug": "e-signatures",
+          "icon": "pencil",
+          "tabLabel": "E-podpisy",
+          "eyebrow": "Odbiór",
+          "title": "Odbiór przez klienta na miejscu, do sprawdzenia później",
+          "body": "Klient podpisuje zlecenie na urządzeniu technika lub przez link wysłany e-mailem. Każdy podpisany PDF ma odcisk, który każdy może sprawdzić.",
+          "features": [
+            "Odręczny podpis na telefonie lub tablecie technika",
+            "Albo wyślij link do podpisu e-mailem, bez zakładania konta",
+            "Publiczna strona potwierdza, czy PDF jest dokładnie tym, co podpisano"
+          ],
+          "shots": [
+            {
+              "file": "esign-signoff.jpg",
+              "alt": "Karta odbioru z nazwiskiem klienta i odręcznym podpisem"
+            },
+            {
+              "file": "esign-verify.jpg",
+              "alt": "Strona weryfikacji potwierdzająca podpisane zlecenie: kto, jak i kiedy"
+            }
+          ]
+        },
+        {
+          "slug": "invoicing",
+          "icon": "scale",
+          "tabLabel": "Fakturowanie",
+          "eyebrow": "Otrzymuj płatności",
+          "title": "Faktury tworzone z już zarejestrowanej pracy",
+          "body": "Przenieś zatwierdzony czas, materiały i dojazdy na fakturę, wystaw ją z ciągłą numeracją i referencją płatności, a wpłaty rejestruj, gdy wpływają.",
+          "features": [
+            "Niezafakturowany czas, materiały i dojazdy według projektu — wybierz, co zafakturować",
+            "VAT w każdej pozycji, ciągła numeracja faktur i referencje płatności",
+            "Płatności i korekty śledzone dla każdej faktury"
+          ],
+          "shots": [
+            {
+              "file": "invoices-list.jpg",
+              "alt": "Lista faktur: szkice, wystawione i opłacone"
+            },
+            {
+              "file": "invoice-detail.jpg",
+              "alt": "Wystawiona faktura z pozycjami, VAT i kwotą do zapłaty"
+            }
+          ]
+        },
+        {
+          "slug": "inventory",
+          "icon": "briefcase",
+          "tabLabel": "Magazyn",
+          "eyebrow": "Magazyn i auta",
+          "title": "Wiesz, co jest w magazynie i w każdym aucie",
+          "body": "Zapasy wyceniane są według średniej ważonej. Technicy pobierają materiał z własnego auta na zleceniu, a trafia on na fakturę po cenie sprzedaży.",
+          "features": [
+            "Magazyny i auta serwisowe ze stanem i wartością w każdej lokalizacji",
+            "Stany minimalne i maksymalne tworzą gotową listę uzupełnień",
+            "Rezerwacje, inwentaryzacje i pełny rejestr ruchów"
+          ],
+          "shots": [
+            {
+              "file": "inventory-stock.jpg",
+              "alt": "Stany według lokalizacji z dostępną ilością, średnim kosztem i wartością"
+            },
+            {
+              "file": "inventory-restock.jpg",
+              "alt": "Lista uzupełnień pozycji w autach poniżej minimum z proponowanymi przesunięciami"
+            }
+          ]
+        },
+        {
+          "slug": "fleet",
+          "icon": "world",
+          "tabLabel": "Flota",
+          "eyebrow": "Dyspozycja",
+          "title": "Zobacz ekipę na mapie i wyślij najbliższą osobę",
+          "body": "Technicy, którzy się zgodzą, udostępniają lokalizację tylko podczas trwającego zlecenia. Dyspozytor widzi, kto gdzie jest, kto jest wolny i najbliżej, oraz proponowaną trasę dnia.",
+          "features": [
+            "Mapa na żywo z dzisiejszymi zleceniami i technikami — za zgodą, tylko w trakcie pracy",
+            "Najbliższy dostępny technik, z oznaczonymi brakującymi uprawnieniami",
+            "Propozycje trasy dnia i dojazd do każdego zlecenia zapisywany do rozliczenia"
+          ],
+          "shots": [
+            {
+              "file": "fleet-live-map.jpg",
+              "alt": "Mapa Sztokholmu na żywo z technikami i dzisiejszymi zleceniami"
+            },
+            {
+              "file": "fleet-dispatch.jpg",
+              "alt": "Lista najbliższych techników do nieobsadzonego zlecenia, obok mapy i trasy dnia"
             }
           ]
         },

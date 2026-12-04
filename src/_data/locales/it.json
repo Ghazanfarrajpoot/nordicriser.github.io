@@ -162,7 +162,7 @@
             },
             {
               "file": "schedule-month.jpg",
-              "alt": "Calendario mensile con gli ordini di lavoro programmati a settembre"
+              "alt": "Calendario mensile con gli ordini di lavoro pianificati"
             }
           ]
         },
@@ -251,6 +251,98 @@
             {
               "file": "client-report-pdf.jpg",
               "alt": "Report cliente in PDF con dati aziendali, informazioni sul progetto e stato delle attività"
+            }
+          ]
+        },
+        {
+          "slug": "e-signatures",
+          "icon": "pencil",
+          "tabLabel": "Firme elettroniche",
+          "eyebrow": "Accettazione",
+          "title": "Firma del cliente in cantiere, verificabile in seguito",
+          "body": "Il cliente firma l'ordine di lavoro sul dispositivo del tecnico o tramite un link via e-mail. Ogni PDF firmato contiene un'impronta che chiunque può verificare.",
+          "features": [
+            "Firma tracciata sullo smartphone o tablet del tecnico",
+            "Oppure invia un link di firma via e-mail, senza account",
+            "Una pagina pubblica conferma se un PDF è esattamente quello firmato"
+          ],
+          "shots": [
+            {
+              "file": "esign-signoff.jpg",
+              "alt": "Scheda di accettazione con il nome del cliente e una firma tracciata"
+            },
+            {
+              "file": "esign-verify.jpg",
+              "alt": "Pagina di verifica che conferma un ordine firmato, con firmatario, metodo e ora"
+            }
+          ]
+        },
+        {
+          "slug": "invoicing",
+          "icon": "scale",
+          "tabLabel": "Fatturazione",
+          "eyebrow": "Incassa",
+          "title": "Fatture costruite dal lavoro già registrato",
+          "body": "Porta in fattura tempo approvato, materiale e trasferte, emettila con numerazione progressiva e riferimento di pagamento e registra i pagamenti quando arrivano.",
+          "features": [
+            "Tempo, materiale e trasferte non fatturati per progetto: scegli cosa fatturare",
+            "IVA per riga, numerazione senza salti e riferimenti di pagamento",
+            "Pagamenti e note di credito tracciati per ogni fattura"
+          ],
+          "shots": [
+            {
+              "file": "invoices-list.jpg",
+              "alt": "Elenco fatture con bozze, emesse e pagate"
+            },
+            {
+              "file": "invoice-detail.jpg",
+              "alt": "Fattura emessa con righe, IVA e importo da incassare"
+            }
+          ]
+        },
+        {
+          "slug": "inventory",
+          "icon": "briefcase",
+          "tabLabel": "Magazzino",
+          "eyebrow": "Magazzino e furgoni",
+          "title": "Sapere cosa c’è in magazzino e in ogni furgone",
+          "body": "Le scorte sono valorizzate al costo medio ponderato. I tecnici usano il materiale del proprio furgone sul lavoro e arriva in fattura al prezzo di vendita.",
+          "features": [
+            "Magazzini e furgoni, con giacenze e valore per ubicazione",
+            "Scorte minime e massime generano una lista di rifornimento pronta",
+            "Prenotazioni, inventari e registro completo dei movimenti"
+          ],
+          "shots": [
+            {
+              "file": "inventory-stock.jpg",
+              "alt": "Giacenze per ubicazione con quantità disponibile, costo medio e valore"
+            },
+            {
+              "file": "inventory-restock.jpg",
+              "alt": "Lista di rifornimento degli articoli dei furgoni sotto il minimo, con trasferimenti suggeriti"
+            }
+          ]
+        },
+        {
+          "slug": "fleet",
+          "icon": "world",
+          "tabLabel": "Flotta",
+          "eyebrow": "Dispatching",
+          "title": "Vedi la squadra sulla mappa e invia il più vicino",
+          "body": "I tecnici che acconsentono condividono la posizione solo mentre un lavoro è in corso. Il dispatching vede chi è dove, chi è libero e più vicino, e un percorso suggerito per la giornata.",
+          "features": [
+            "Mappa live dei lavori e dei tecnici di oggi — su consenso, solo durante il lavoro",
+            "Tecnico disponibile più vicino, con le competenze mancanti segnalate",
+            "Percorso giornaliero suggerito e tragitto verso ogni lavoro registrato per la fatturazione"
+          ],
+          "shots": [
+            {
+              "file": "fleet-live-map.jpg",
+              "alt": "Mappa live di Stoccolma con tecnici e lavori di oggi"
+            },
+            {
+              "file": "fleet-dispatch.jpg",
+              "alt": "Elenco dei tecnici più vicini per un lavoro da assegnare, accanto a mappa e percorso"
             }
           ]
         },

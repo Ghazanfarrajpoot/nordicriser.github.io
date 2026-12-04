@@ -162,7 +162,7 @@
             },
             {
               "file": "schedule-month.jpg",
-              "alt": "Calendario mensual con las órdenes de trabajo programadas en septiembre"
+              "alt": "Calendario mensual con las órdenes de trabajo programadas"
             }
           ]
         },
@@ -251,6 +251,98 @@
             {
               "file": "client-report-pdf.jpg",
               "alt": "Informe de cliente en PDF con los datos de la empresa, la información del proyecto y el estado de las tareas"
+            }
+          ]
+        },
+        {
+          "slug": "e-signatures",
+          "icon": "pencil",
+          "tabLabel": "Firma electrónica",
+          "eyebrow": "Conformidad",
+          "title": "Conformidad del cliente en obra, verificable después",
+          "body": "El cliente firma la orden de trabajo en el dispositivo del técnico o mediante un enlace por correo. Cada PDF firmado lleva una huella que cualquiera puede comprobar.",
+          "features": [
+            "Firma manuscrita en el móvil o la tableta del técnico",
+            "O envía un enlace de firma por correo, sin necesidad de cuenta",
+            "Una página pública confirma si un PDF es exactamente lo que se firmó"
+          ],
+          "shots": [
+            {
+              "file": "esign-signoff.jpg",
+              "alt": "Tarjeta de conformidad con el nombre del cliente y una firma manuscrita"
+            },
+            {
+              "file": "esign-verify.jpg",
+              "alt": "Página de verificación que confirma una orden firmada, con firmante, método y hora"
+            }
+          ]
+        },
+        {
+          "slug": "invoicing",
+          "icon": "scale",
+          "tabLabel": "Facturación",
+          "eyebrow": "Cobra",
+          "title": "Facturas creadas a partir del trabajo ya registrado",
+          "body": "Pasa a una factura el tiempo aprobado, el material y los desplazamientos, emítela con numeración correlativa y referencia de pago, y registra los cobros cuando lleguen.",
+          "features": [
+            "Tiempo, material y desplazamientos sin facturar por proyecto: elige qué facturar",
+            "IVA por línea, numeración correlativa sin huecos y referencias de pago",
+            "Cobros y abonos registrados en cada factura"
+          ],
+          "shots": [
+            {
+              "file": "invoices-list.jpg",
+              "alt": "Lista de facturas con borradores, emitidas y pagadas"
+            },
+            {
+              "file": "invoice-detail.jpg",
+              "alt": "Factura emitida con líneas, IVA e importe pendiente"
+            }
+          ]
+        },
+        {
+          "slug": "inventory",
+          "icon": "briefcase",
+          "tabLabel": "Inventario",
+          "eyebrow": "Almacén y furgonetas",
+          "title": "Sabe qué hay en el almacén y en cada furgoneta",
+          "body": "El stock se valora a coste medio ponderado. Los técnicos usan material de su propia furgoneta en la obra y llega a la factura a precio de venta.",
+          "features": [
+            "Almacenes y furgonetas, con existencias y valor por ubicación",
+            "Los mínimos y máximos generan una lista de reposición lista para usar",
+            "Reservas, recuentos de inventario y un registro completo de movimientos"
+          ],
+          "shots": [
+            {
+              "file": "inventory-stock.jpg",
+              "alt": "Existencias por ubicación con cantidad disponible, coste medio y valor"
+            },
+            {
+              "file": "inventory-restock.jpg",
+              "alt": "Lista de reposición con artículos de furgoneta bajo mínimo y traspasos sugeridos"
+            }
+          ]
+        },
+        {
+          "slug": "fleet",
+          "icon": "world",
+          "tabLabel": "Flota",
+          "eyebrow": "Despacho",
+          "title": "Ve a tu equipo en el mapa y envía al más cercano",
+          "body": "Los técnicos que lo aceptan comparten su posición solo mientras hay un trabajo en curso. Despacho ve quién está dónde, quién está libre y más cerca, y una ruta sugerida para el día.",
+          "features": [
+            "Mapa en directo con los trabajos y técnicos de hoy — voluntario, solo durante el trabajo",
+            "Técnico disponible más cercano, con las competencias que faltan señaladas",
+            "Sugerencias de ruta diaria y el desplazamiento a cada trabajo registrado para facturar"
+          ],
+          "shots": [
+            {
+              "file": "fleet-live-map.jpg",
+              "alt": "Mapa en directo de Estocolmo con técnicos y los trabajos de hoy"
+            },
+            {
+              "file": "fleet-dispatch.jpg",
+              "alt": "Lista de técnicos más cercanos para un trabajo sin asignar, junto al mapa y la ruta del día"
             }
           ]
         },

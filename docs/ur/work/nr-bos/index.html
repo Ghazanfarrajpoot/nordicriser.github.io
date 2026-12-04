@@ -507,6 +507,50 @@
         </button>
         <button type="button"
                 role="tab"
+                id="nrb2-tab-nr-bos-e-signatures"
+                aria-controls="nrb2-panel-nr-bos-e-signatures"
+                aria-selected="false"
+                tabindex="-1"
+                data-nrb2-tab="e-signatures"
+                class="nrb2-tab">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20 4.6 16.2 15.3 5.5a1.7 1.7 0 0 1 2.4 0l1.8 1.8a1.7 1.7 0 0 1 0 2.4L8.8 19.4 4 20Z"/><path d="M13.7 7 17 10.3"/></svg>
+          <span class="nrb2-tab__label">ای دستخط</span>
+        </button>
+        <button type="button"
+                role="tab"
+                id="nrb2-tab-nr-bos-invoicing"
+                aria-controls="nrb2-panel-nr-bos-invoicing"
+                aria-selected="false"
+                tabindex="-1"
+                data-nrb2-tab="invoicing"
+                class="nrb2-tab">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M6 8h12M6 8l-3 6a3 3 0 0 0 6 0Zm12 0-3 6a3 3 0 0 0 6 0Z"/></svg>
+          <span class="nrb2-tab__label">انوائسنگ</span>
+        </button>
+        <button type="button"
+                role="tab"
+                id="nrb2-tab-nr-bos-inventory"
+                aria-controls="nrb2-panel-nr-bos-inventory"
+                aria-selected="false"
+                tabindex="-1"
+                data-nrb2-tab="inventory"
+                class="nrb2-tab">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7.5" width="18" height="12" rx="2"/><path d="M8 7.5V6a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v1.5"/><path d="M3 12.5h18"/></svg>
+          <span class="nrb2-tab__label">انوینٹری</span>
+        </button>
+        <button type="button"
+                role="tab"
+                id="nrb2-tab-nr-bos-fleet"
+                aria-controls="nrb2-panel-nr-bos-fleet"
+                aria-selected="false"
+                tabindex="-1"
+                data-nrb2-tab="fleet"
+                class="nrb2-tab">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 9.5h17M3.5 14.5h17"/><path d="M12 3.5c2.5 2.3 3.8 5.2 3.8 8.5s-1.3 6.2-3.8 8.5c-2.5-2.3-3.8-5.2-3.8-8.5S9.5 5.8 12 3.5Z"/></svg>
+          <span class="nrb2-tab__label">فلیٹ</span>
+        </button>
+        <button type="button"
+                role="tab"
                 id="nrb2-tab-nr-bos-analytics"
                 aria-controls="nrb2-panel-nr-bos-analytics"
                 aria-selected="false"
@@ -613,8 +657,8 @@
             </figure>
             <figure class="nrb2-frame">
               <div class="nrb2-frame-bar"><i></i><i></i><i></i></div>
-              <img src="/assets/img/nr-bos/schedule-month.jpg" alt="ستمبر میں شیڈول شدہ ورک آرڈرز دکھانے والا ماہانہ کیلنڈر" loading="lazy" width="1568" height="710">
-              <figcaption>ستمبر میں شیڈول شدہ ورک آرڈرز دکھانے والا ماہانہ کیلنڈر</figcaption>
+              <img src="/assets/img/nr-bos/schedule-month.jpg" alt="ماہانہ کیلنڈر جس میں شیڈول شدہ ورک آرڈرز دکھائے گئے ہیں" loading="lazy" width="1568" height="710">
+              <figcaption>ماہانہ کیلنڈر جس میں شیڈول شدہ ورک آرڈرز دکھائے گئے ہیں</figcaption>
             </figure>
           </div>
         </div>
@@ -730,6 +774,114 @@
               <div class="nrb2-frame-bar"><i></i><i></i><i></i></div>
               <img src="/assets/img/nr-bos/client-report-pdf.jpg" alt="تیار شدہ کلائنٹ رپورٹ PDF جس میں کمپنی کی تفصیلات، پروجیکٹ کی معلومات اور ٹاسک کی حیثیت ہے" loading="lazy" width="1568" height="710">
               <figcaption>تیار شدہ کلائنٹ رپورٹ PDF جس میں کمپنی کی تفصیلات، پروجیکٹ کی معلومات اور ٹاسک کی حیثیت ہے</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div role="tabpanel"
+             id="nrb2-panel-nr-bos-e-signatures"
+             aria-labelledby="nrb2-tab-nr-bos-e-signatures"
+             data-nrb2-panel="e-signatures"
+             class="nrb2-panel"
+             tabindex="0">
+          <p class="nrb2-panel__eyebrow">منظوری</p>
+          <h3 class="nrb2-panel__title">سائٹ پر کسٹمر کی منظوری، بعد میں قابلِ تصدیق</h3>
+          <p class="nrb2-panel__body">کسٹمر ٹیکنیشن کے آلے پر یا ای میل لنک کے ذریعے ورک آرڈر پر دستخط کرتا ہے۔ ہر دستخط شدہ PDF میں ایک فنگر پرنٹ ہوتا ہے جسے کوئی بھی جانچ سکتا ہے۔</p>
+          <ul class="nrb2-feat">
+            <li>ٹیکنیشن کے فون یا ٹیبلیٹ پر ہاتھ سے بنایا گیا دستخط</li>
+            <li>یا ای میل کے ذریعے دستخط کا لنک بھیجیں، اکاؤنٹ کی ضرورت نہیں</li>
+            <li>ایک عوامی صفحہ تصدیق کرتا ہے کہ PDF بالکل وہی ہے جس پر دستخط ہوئے</li>
+          </ul>
+          <div class="nrb2-shots n2">
+            <figure class="nrb2-frame">
+              <div class="nrb2-frame-bar"><i></i><i></i><i></i></div>
+              <img src="/assets/img/nr-bos/esign-signoff.jpg" alt="کسٹمر کے نام اور ہاتھ سے بنے دستخط کے ساتھ منظوری کارڈ" loading="lazy" width="1568" height="710">
+              <figcaption>کسٹمر کے نام اور ہاتھ سے بنے دستخط کے ساتھ منظوری کارڈ</figcaption>
+            </figure>
+            <figure class="nrb2-frame">
+              <div class="nrb2-frame-bar"><i></i><i></i><i></i></div>
+              <img src="/assets/img/nr-bos/esign-verify.jpg" alt="تصدیقی صفحہ جو دستخط شدہ ورک آرڈر کی تصدیق کرتا ہے: دستخط کنندہ، طریقہ اور وقت" loading="lazy" width="1568" height="710">
+              <figcaption>تصدیقی صفحہ جو دستخط شدہ ورک آرڈر کی تصدیق کرتا ہے: دستخط کنندہ، طریقہ اور وقت</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div role="tabpanel"
+             id="nrb2-panel-nr-bos-invoicing"
+             aria-labelledby="nrb2-tab-nr-bos-invoicing"
+             data-nrb2-panel="invoicing"
+             class="nrb2-panel"
+             tabindex="0">
+          <p class="nrb2-panel__eyebrow">ادائیگی وصول کریں</p>
+          <h3 class="nrb2-panel__title">پہلے سے درج کام سے بنی انوائسز</h3>
+          <p class="nrb2-panel__body">منظور شدہ وقت، میٹیریل اور سفر کو انوائس میں لائیں، اسے مسلسل نمبر اور ادائیگی ریفرنس کے ساتھ جاری کریں، اور ادائیگیاں آنے پر درج کریں۔</p>
+          <ul class="nrb2-feat">
+            <li>ہر پروجیکٹ کا غیر بل شدہ وقت، میٹیریل اور سفر — منتخب کریں کیا بل کرنا ہے</li>
+            <li>ہر لائن پر VAT، بلا وقفہ انوائس نمبر اور ادائیگی ریفرنس</li>
+            <li>ہر انوائس کے ساتھ ادائیگیاں اور کریڈٹ نوٹس کا ریکارڈ</li>
+          </ul>
+          <div class="nrb2-shots n2">
+            <figure class="nrb2-frame">
+              <div class="nrb2-frame-bar"><i></i><i></i><i></i></div>
+              <img src="/assets/img/nr-bos/invoices-list.jpg" alt="ڈرافٹ، جاری شدہ اور ادا شدہ انوائسز کی فہرست" loading="lazy" width="1568" height="710">
+              <figcaption>ڈرافٹ، جاری شدہ اور ادا شدہ انوائسز کی فہرست</figcaption>
+            </figure>
+            <figure class="nrb2-frame">
+              <div class="nrb2-frame-bar"><i></i><i></i><i></i></div>
+              <img src="/assets/img/nr-bos/invoice-detail.jpg" alt="لائنوں، VAT اور واجب الادا رقم کے ساتھ جاری شدہ انوائس" loading="lazy" width="1568" height="710">
+              <figcaption>لائنوں، VAT اور واجب الادا رقم کے ساتھ جاری شدہ انوائس</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div role="tabpanel"
+             id="nrb2-panel-nr-bos-inventory"
+             aria-labelledby="nrb2-tab-nr-bos-inventory"
+             data-nrb2-panel="inventory"
+             class="nrb2-panel"
+             tabindex="0">
+          <p class="nrb2-panel__eyebrow">گودام اور گاڑیاں</p>
+          <h3 class="nrb2-panel__title">جانیں گودام اور ہر گاڑی میں کیا موجود ہے</h3>
+          <p class="nrb2-panel__body">اسٹاک کی قیمت موونگ ایوریج لاگت پر لگائی جاتی ہے۔ ٹیکنیشن کام پر اپنی گاڑی سے میٹیریل استعمال کرتے ہیں، اور یہ فروخت کی قیمت پر انوائس میں آ جاتا ہے۔</p>
+          <ul class="nrb2-feat">
+            <li>گودام اور گاڑیاں، ہر مقام پر مقدار اور مالیت کے ساتھ</li>
+            <li>کم از کم اور زیادہ سے زیادہ حدیں تیار ری اسٹاک فہرست بناتی ہیں</li>
+            <li>ریزرویشنز، اسٹاک گنتی اور حرکات کا مکمل ریکارڈ</li>
+          </ul>
+          <div class="nrb2-shots n2">
+            <figure class="nrb2-frame">
+              <div class="nrb2-frame-bar"><i></i><i></i><i></i></div>
+              <img src="/assets/img/nr-bos/inventory-stock.jpg" alt="ہر مقام پر اسٹاک: دستیاب مقدار، اوسط لاگت اور مالیت" loading="lazy" width="1568" height="710">
+              <figcaption>ہر مقام پر اسٹاک: دستیاب مقدار، اوسط لاگت اور مالیت</figcaption>
+            </figure>
+            <figure class="nrb2-frame">
+              <div class="nrb2-frame-bar"><i></i><i></i><i></i></div>
+              <img src="/assets/img/nr-bos/inventory-restock.jpg" alt="کم از کم سے نیچے گاڑی کے آئٹمز کی ری اسٹاک فہرست، تجویز کردہ منتقلیوں کے ساتھ" loading="lazy" width="1568" height="710">
+              <figcaption>کم از کم سے نیچے گاڑی کے آئٹمز کی ری اسٹاک فہرست، تجویز کردہ منتقلیوں کے ساتھ</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div role="tabpanel"
+             id="nrb2-panel-nr-bos-fleet"
+             aria-labelledby="nrb2-tab-nr-bos-fleet"
+             data-nrb2-panel="fleet"
+             class="nrb2-panel"
+             tabindex="0">
+          <p class="nrb2-panel__eyebrow">ڈسپیچ</p>
+          <h3 class="nrb2-panel__title">اپنی ٹیم کو نقشے پر دیکھیں اور قریب ترین کو بھیجیں</h3>
+          <p class="nrb2-panel__body">رضامند ٹیکنیشن صرف کام جاری ہونے کے دوران اپنی لوکیشن شیئر کرتے ہیں۔ ڈسپیچ دیکھتا ہے کون کہاں ہے، کون فارغ اور قریب ترین ہے، اور دن کا تجویز کردہ راستہ۔</p>
+          <ul class="nrb2-feat">
+            <li>آج کے کاموں اور ٹیکنیشنز کا لائیو نقشہ — رضامندی سے، صرف کام کے دوران</li>
+            <li>قریب ترین دستیاب ٹیکنیشن، کمی والی مہارتیں نمایاں</li>
+            <li>دن کے راستے کی تجاویز، اور ہر کام تک سفر بلنگ کے لیے درج</li>
+          </ul>
+          <div class="nrb2-shots n2">
+            <figure class="nrb2-frame">
+              <div class="nrb2-frame-bar"><i></i><i></i><i></i></div>
+              <img src="/assets/img/nr-bos/fleet-live-map.jpg" alt="اسٹاک ہوم کا لائیو نقشہ ٹیکنیشنز اور آج کے کاموں کے ساتھ" loading="lazy" width="1568" height="710">
+              <figcaption>اسٹاک ہوم کا لائیو نقشہ ٹیکنیشنز اور آج کے کاموں کے ساتھ</figcaption>
+            </figure>
+            <figure class="nrb2-frame">
+              <div class="nrb2-frame-bar"><i></i><i></i><i></i></div>
+              <img src="/assets/img/nr-bos/fleet-dispatch.jpg" alt="غیر تفویض شدہ کام کے لیے قریب ترین ٹیکنیشنز کی فہرست، نقشے اور دن کے راستے کے ساتھ" loading="lazy" width="1568" height="710">
+              <figcaption>غیر تفویض شدہ کام کے لیے قریب ترین ٹیکنیشنز کی فہرست، نقشے اور دن کے راستے کے ساتھ</figcaption>
             </figure>
           </div>
         </div>

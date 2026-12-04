@@ -162,7 +162,7 @@
             },
             {
               "file": "schedule-month.jpg",
-              "alt": "Calendário mensal com as ordens de trabalho agendadas em setembro"
+              "alt": "Calendário mensal com as ordens de serviço agendadas"
             }
           ]
         },
@@ -251,6 +251,98 @@
             {
               "file": "client-report-pdf.jpg",
               "alt": "Relatório PDF para o cliente com os dados da empresa, as informações do projeto e o estado das tarefas"
+            }
+          ]
+        },
+        {
+          "slug": "e-signatures",
+          "icon": "pencil",
+          "tabLabel": "Assinatura eletrónica",
+          "eyebrow": "Aceitação",
+          "title": "Aceitação do cliente no local, verificável depois",
+          "body": "O cliente assina a ordem de serviço no dispositivo do técnico ou através de um link por e-mail. Cada PDF assinado tem uma impressão digital que qualquer pessoa pode verificar.",
+          "features": [
+            "Assinatura desenhada no telemóvel ou tablet do técnico",
+            "Ou envie um link de assinatura por e-mail, sem conta",
+            "Uma página pública confirma se um PDF é exatamente o que foi assinado"
+          ],
+          "shots": [
+            {
+              "file": "esign-signoff.jpg",
+              "alt": "Cartão de aceitação com o nome do cliente e uma assinatura desenhada"
+            },
+            {
+              "file": "esign-verify.jpg",
+              "alt": "Página de verificação que confirma uma ordem assinada, com signatário, método e hora"
+            }
+          ]
+        },
+        {
+          "slug": "invoicing",
+          "icon": "scale",
+          "tabLabel": "Faturação",
+          "eyebrow": "Receber",
+          "title": "Faturas criadas a partir do trabalho já registado",
+          "body": "Passe para uma fatura o tempo aprovado, o material e as deslocações, emita-a com numeração sequencial e referência de pagamento e registe os pagamentos à medida que chegam.",
+          "features": [
+            "Tempo, material e deslocações por faturar, por projeto — escolha o que faturar",
+            "IVA por linha, numeração sem falhas e referências de pagamento",
+            "Pagamentos e notas de crédito associados a cada fatura"
+          ],
+          "shots": [
+            {
+              "file": "invoices-list.jpg",
+              "alt": "Lista de faturas com rascunhos, emitidas e pagas"
+            },
+            {
+              "file": "invoice-detail.jpg",
+              "alt": "Fatura emitida com linhas, IVA e valor em dívida"
+            }
+          ]
+        },
+        {
+          "slug": "inventory",
+          "icon": "briefcase",
+          "tabLabel": "Inventário",
+          "eyebrow": "Armazém e carrinhas",
+          "title": "Saiba o que há no armazém e em cada carrinha",
+          "body": "O stock é valorizado ao custo médio ponderado. Os técnicos usam material da própria carrinha no trabalho e ele chega à fatura ao preço de venda.",
+          "features": [
+            "Armazéns e carrinhas, com quantidades e valor por local",
+            "Mínimos e máximos geram uma lista de reposição pronta",
+            "Reservas, contagens e um registo completo de movimentos"
+          ],
+          "shots": [
+            {
+              "file": "inventory-stock.jpg",
+              "alt": "Stock por local com quantidade disponível, custo médio e valor"
+            },
+            {
+              "file": "inventory-restock.jpg",
+              "alt": "Lista de reposição de artigos das carrinhas abaixo do mínimo, com transferências sugeridas"
+            }
+          ]
+        },
+        {
+          "slug": "fleet",
+          "icon": "world",
+          "tabLabel": "Frota",
+          "eyebrow": "Despacho",
+          "title": "Veja a equipa no mapa e envie o mais próximo",
+          "body": "Os técnicos que aceitam partilham a posição apenas enquanto há um trabalho em curso. O despacho vê quem está onde, quem está livre e mais perto, e uma rota sugerida para o dia.",
+          "features": [
+            "Mapa em tempo real dos trabalhos e técnicos de hoje — opcional, só durante o trabalho",
+            "Técnico disponível mais próximo, com competências em falta assinaladas",
+            "Sugestões de rota diária e a deslocação a cada trabalho registada para faturação"
+          ],
+          "shots": [
+            {
+              "file": "fleet-live-map.jpg",
+              "alt": "Mapa em tempo real de Estocolmo com técnicos e os trabalhos de hoje"
+            },
+            {
+              "file": "fleet-dispatch.jpg",
+              "alt": "Lista dos técnicos mais próximos para um trabalho por atribuir, junto ao mapa e à rota do dia"
             }
           ]
         },

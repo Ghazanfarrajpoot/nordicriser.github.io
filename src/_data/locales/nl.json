@@ -162,7 +162,7 @@
             },
             {
               "file": "schedule-month.jpg",
-              "alt": "Maandkalender met werkorders die in september zijn ingepland"
+              "alt": "Maandkalender met ingeplande werkorders"
             }
           ]
         },
@@ -251,6 +251,98 @@
             {
               "file": "client-report-pdf.jpg",
               "alt": "Gegenereerd klantrapport als pdf met bedrijfsgegevens, projectinformatie en taakstatus"
+            }
+          ]
+        },
+        {
+          "slug": "e-signatures",
+          "icon": "pencil",
+          "tabLabel": "E-handtekeningen",
+          "eyebrow": "Oplevering",
+          "title": "Klant tekent ter plaatse, achteraf controleerbaar",
+          "body": "De klant ondertekent de werkorder op het apparaat van de monteur of via een link per e-mail. Elke ondertekende pdf heeft een vingerafdruk die iedereen kan controleren.",
+          "features": [
+            "Getekende handtekening op de telefoon of tablet van de monteur",
+            "Of stuur een ondertekeningslink per e-mail, zonder account",
+            "Een openbare pagina bevestigt of een pdf precies is wat er ondertekend werd"
+          ],
+          "shots": [
+            {
+              "file": "esign-signoff.jpg",
+              "alt": "Opleveringskaart met de naam van de klant en een getekende handtekening"
+            },
+            {
+              "file": "esign-verify.jpg",
+              "alt": "Controlepagina die een ondertekende werkorder bevestigt, met ondertekenaar, methode en tijd"
+            }
+          ]
+        },
+        {
+          "slug": "invoicing",
+          "icon": "scale",
+          "tabLabel": "Facturatie",
+          "eyebrow": "Betaald krijgen",
+          "title": "Facturen op basis van het werk dat al is vastgelegd",
+          "body": "Neem goedgekeurde uren, materiaal en reizen over in een factuur, verstuur die met doorlopende nummering en betalingskenmerk en registreer betalingen zodra ze binnenkomen.",
+          "features": [
+            "Niet-gefactureerde uren, materiaal en reizen per project: kies wat je factureert",
+            "Btw per regel, doorlopende factuurnummers en betalingskenmerken",
+            "Betalingen en creditnota’s per factuur bijgehouden"
+          ],
+          "shots": [
+            {
+              "file": "invoices-list.jpg",
+              "alt": "Factuuroverzicht met concepten, verstuurde en betaalde facturen"
+            },
+            {
+              "file": "invoice-detail.jpg",
+              "alt": "Verstuurde factuur met regels, btw en openstaand bedrag"
+            }
+          ]
+        },
+        {
+          "slug": "inventory",
+          "icon": "briefcase",
+          "tabLabel": "Voorraad",
+          "eyebrow": "Magazijn & bussen",
+          "title": "Weten wat er in het magazijn en in elke bus ligt",
+          "body": "Voorraad wordt gewaardeerd tegen voortschrijdend gemiddelde kostprijs. Monteurs gebruiken materiaal uit hun eigen bus en het komt tegen verkoopprijs op de factuur.",
+          "features": [
+            "Magazijnen en bussen, met voorraad en waarde per locatie",
+            "Minimum- en maximumniveaus leveren een kant-en-klare aanvullijst",
+            "Reserveringen, tellingen en een volledig mutatieoverzicht"
+          ],
+          "shots": [
+            {
+              "file": "inventory-stock.jpg",
+              "alt": "Voorraad per locatie met beschikbaar aantal, gemiddelde kostprijs en waarde"
+            },
+            {
+              "file": "inventory-restock.jpg",
+              "alt": "Aanvullijst met busartikelen onder het minimum en voorgestelde verplaatsingen"
+            }
+          ]
+        },
+        {
+          "slug": "fleet",
+          "icon": "world",
+          "tabLabel": "Wagenpark",
+          "eyebrow": "Planning",
+          "title": "Zie je team op de kaart en stuur de dichtstbijzijnde",
+          "body": "Monteurs die toestemming geven delen hun locatie alleen terwijl een klus loopt. De planner ziet wie waar is, wie vrij en het dichtstbij is, en een voorgestelde route voor de dag.",
+          "features": [
+            "Live kaart met de klussen en monteurs van vandaag — vrijwillig, alleen tijdens het werk",
+            "Dichtstbijzijnde beschikbare monteur, ontbrekende vaardigheden gemarkeerd",
+            "Voorgestelde dagroute, en de rit naar elke klus vastgelegd voor facturatie"
+          ],
+          "shots": [
+            {
+              "file": "fleet-live-map.jpg",
+              "alt": "Live kaart van Stockholm met monteurs en de klussen van vandaag"
+            },
+            {
+              "file": "fleet-dispatch.jpg",
+              "alt": "Lijst met dichtstbijzijnde monteurs voor een open klus, naast de kaart en dagroute"
             }
           ]
         },

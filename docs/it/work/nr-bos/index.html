@@ -506,6 +506,50 @@
         </button>
         <button type="button"
                 role="tab"
+                id="nrb2-tab-nr-bos-e-signatures"
+                aria-controls="nrb2-panel-nr-bos-e-signatures"
+                aria-selected="false"
+                tabindex="-1"
+                data-nrb2-tab="e-signatures"
+                class="nrb2-tab">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20 4.6 16.2 15.3 5.5a1.7 1.7 0 0 1 2.4 0l1.8 1.8a1.7 1.7 0 0 1 0 2.4L8.8 19.4 4 20Z"/><path d="M13.7 7 17 10.3"/></svg>
+          <span class="nrb2-tab__label">Firme elettroniche</span>
+        </button>
+        <button type="button"
+                role="tab"
+                id="nrb2-tab-nr-bos-invoicing"
+                aria-controls="nrb2-panel-nr-bos-invoicing"
+                aria-selected="false"
+                tabindex="-1"
+                data-nrb2-tab="invoicing"
+                class="nrb2-tab">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M6 8h12M6 8l-3 6a3 3 0 0 0 6 0Zm12 0-3 6a3 3 0 0 0 6 0Z"/></svg>
+          <span class="nrb2-tab__label">Fatturazione</span>
+        </button>
+        <button type="button"
+                role="tab"
+                id="nrb2-tab-nr-bos-inventory"
+                aria-controls="nrb2-panel-nr-bos-inventory"
+                aria-selected="false"
+                tabindex="-1"
+                data-nrb2-tab="inventory"
+                class="nrb2-tab">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7.5" width="18" height="12" rx="2"/><path d="M8 7.5V6a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v1.5"/><path d="M3 12.5h18"/></svg>
+          <span class="nrb2-tab__label">Magazzino</span>
+        </button>
+        <button type="button"
+                role="tab"
+                id="nrb2-tab-nr-bos-fleet"
+                aria-controls="nrb2-panel-nr-bos-fleet"
+                aria-selected="false"
+                tabindex="-1"
+                data-nrb2-tab="fleet"
+                class="nrb2-tab">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 9.5h17M3.5 14.5h17"/><path d="M12 3.5c2.5 2.3 3.8 5.2 3.8 8.5s-1.3 6.2-3.8 8.5c-2.5-2.3-3.8-5.2-3.8-8.5S9.5 5.8 12 3.5Z"/></svg>
+          <span class="nrb2-tab__label">Flotta</span>
+        </button>
+        <button type="button"
+                role="tab"
                 id="nrb2-tab-nr-bos-analytics"
                 aria-controls="nrb2-panel-nr-bos-analytics"
                 aria-selected="false"
@@ -612,8 +656,8 @@
             </figure>
             <figure class="nrb2-frame">
               <div class="nrb2-frame-bar"><i></i><i></i><i></i></div>
-              <img src="/assets/img/nr-bos/schedule-month.jpg" alt="Calendario mensile con gli ordini di lavoro programmati a settembre" loading="lazy" width="1568" height="710">
-              <figcaption>Calendario mensile con gli ordini di lavoro programmati a settembre</figcaption>
+              <img src="/assets/img/nr-bos/schedule-month.jpg" alt="Calendario mensile con gli ordini di lavoro pianificati" loading="lazy" width="1568" height="710">
+              <figcaption>Calendario mensile con gli ordini di lavoro pianificati</figcaption>
             </figure>
           </div>
         </div>
@@ -729,6 +773,114 @@
               <div class="nrb2-frame-bar"><i></i><i></i><i></i></div>
               <img src="/assets/img/nr-bos/client-report-pdf.jpg" alt="Report cliente in PDF con dati aziendali, informazioni sul progetto e stato delle attività" loading="lazy" width="1568" height="710">
               <figcaption>Report cliente in PDF con dati aziendali, informazioni sul progetto e stato delle attività</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div role="tabpanel"
+             id="nrb2-panel-nr-bos-e-signatures"
+             aria-labelledby="nrb2-tab-nr-bos-e-signatures"
+             data-nrb2-panel="e-signatures"
+             class="nrb2-panel"
+             tabindex="0">
+          <p class="nrb2-panel__eyebrow">Accettazione</p>
+          <h3 class="nrb2-panel__title">Firma del cliente in cantiere, verificabile in seguito</h3>
+          <p class="nrb2-panel__body">Il cliente firma l&#39;ordine di lavoro sul dispositivo del tecnico o tramite un link via e-mail. Ogni PDF firmato contiene un&#39;impronta che chiunque può verificare.</p>
+          <ul class="nrb2-feat">
+            <li>Firma tracciata sullo smartphone o tablet del tecnico</li>
+            <li>Oppure invia un link di firma via e-mail, senza account</li>
+            <li>Una pagina pubblica conferma se un PDF è esattamente quello firmato</li>
+          </ul>
+          <div class="nrb2-shots n2">
+            <figure class="nrb2-frame">
+              <div class="nrb2-frame-bar"><i></i><i></i><i></i></div>
+              <img src="/assets/img/nr-bos/esign-signoff.jpg" alt="Scheda di accettazione con il nome del cliente e una firma tracciata" loading="lazy" width="1568" height="710">
+              <figcaption>Scheda di accettazione con il nome del cliente e una firma tracciata</figcaption>
+            </figure>
+            <figure class="nrb2-frame">
+              <div class="nrb2-frame-bar"><i></i><i></i><i></i></div>
+              <img src="/assets/img/nr-bos/esign-verify.jpg" alt="Pagina di verifica che conferma un ordine firmato, con firmatario, metodo e ora" loading="lazy" width="1568" height="710">
+              <figcaption>Pagina di verifica che conferma un ordine firmato, con firmatario, metodo e ora</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div role="tabpanel"
+             id="nrb2-panel-nr-bos-invoicing"
+             aria-labelledby="nrb2-tab-nr-bos-invoicing"
+             data-nrb2-panel="invoicing"
+             class="nrb2-panel"
+             tabindex="0">
+          <p class="nrb2-panel__eyebrow">Incassa</p>
+          <h3 class="nrb2-panel__title">Fatture costruite dal lavoro già registrato</h3>
+          <p class="nrb2-panel__body">Porta in fattura tempo approvato, materiale e trasferte, emettila con numerazione progressiva e riferimento di pagamento e registra i pagamenti quando arrivano.</p>
+          <ul class="nrb2-feat">
+            <li>Tempo, materiale e trasferte non fatturati per progetto: scegli cosa fatturare</li>
+            <li>IVA per riga, numerazione senza salti e riferimenti di pagamento</li>
+            <li>Pagamenti e note di credito tracciati per ogni fattura</li>
+          </ul>
+          <div class="nrb2-shots n2">
+            <figure class="nrb2-frame">
+              <div class="nrb2-frame-bar"><i></i><i></i><i></i></div>
+              <img src="/assets/img/nr-bos/invoices-list.jpg" alt="Elenco fatture con bozze, emesse e pagate" loading="lazy" width="1568" height="710">
+              <figcaption>Elenco fatture con bozze, emesse e pagate</figcaption>
+            </figure>
+            <figure class="nrb2-frame">
+              <div class="nrb2-frame-bar"><i></i><i></i><i></i></div>
+              <img src="/assets/img/nr-bos/invoice-detail.jpg" alt="Fattura emessa con righe, IVA e importo da incassare" loading="lazy" width="1568" height="710">
+              <figcaption>Fattura emessa con righe, IVA e importo da incassare</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div role="tabpanel"
+             id="nrb2-panel-nr-bos-inventory"
+             aria-labelledby="nrb2-tab-nr-bos-inventory"
+             data-nrb2-panel="inventory"
+             class="nrb2-panel"
+             tabindex="0">
+          <p class="nrb2-panel__eyebrow">Magazzino e furgoni</p>
+          <h3 class="nrb2-panel__title">Sapere cosa c’è in magazzino e in ogni furgone</h3>
+          <p class="nrb2-panel__body">Le scorte sono valorizzate al costo medio ponderato. I tecnici usano il materiale del proprio furgone sul lavoro e arriva in fattura al prezzo di vendita.</p>
+          <ul class="nrb2-feat">
+            <li>Magazzini e furgoni, con giacenze e valore per ubicazione</li>
+            <li>Scorte minime e massime generano una lista di rifornimento pronta</li>
+            <li>Prenotazioni, inventari e registro completo dei movimenti</li>
+          </ul>
+          <div class="nrb2-shots n2">
+            <figure class="nrb2-frame">
+              <div class="nrb2-frame-bar"><i></i><i></i><i></i></div>
+              <img src="/assets/img/nr-bos/inventory-stock.jpg" alt="Giacenze per ubicazione con quantità disponibile, costo medio e valore" loading="lazy" width="1568" height="710">
+              <figcaption>Giacenze per ubicazione con quantità disponibile, costo medio e valore</figcaption>
+            </figure>
+            <figure class="nrb2-frame">
+              <div class="nrb2-frame-bar"><i></i><i></i><i></i></div>
+              <img src="/assets/img/nr-bos/inventory-restock.jpg" alt="Lista di rifornimento degli articoli dei furgoni sotto il minimo, con trasferimenti suggeriti" loading="lazy" width="1568" height="710">
+              <figcaption>Lista di rifornimento degli articoli dei furgoni sotto il minimo, con trasferimenti suggeriti</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div role="tabpanel"
+             id="nrb2-panel-nr-bos-fleet"
+             aria-labelledby="nrb2-tab-nr-bos-fleet"
+             data-nrb2-panel="fleet"
+             class="nrb2-panel"
+             tabindex="0">
+          <p class="nrb2-panel__eyebrow">Dispatching</p>
+          <h3 class="nrb2-panel__title">Vedi la squadra sulla mappa e invia il più vicino</h3>
+          <p class="nrb2-panel__body">I tecnici che acconsentono condividono la posizione solo mentre un lavoro è in corso. Il dispatching vede chi è dove, chi è libero e più vicino, e un percorso suggerito per la giornata.</p>
+          <ul class="nrb2-feat">
+            <li>Mappa live dei lavori e dei tecnici di oggi — su consenso, solo durante il lavoro</li>
+            <li>Tecnico disponibile più vicino, con le competenze mancanti segnalate</li>
+            <li>Percorso giornaliero suggerito e tragitto verso ogni lavoro registrato per la fatturazione</li>
+          </ul>
+          <div class="nrb2-shots n2">
+            <figure class="nrb2-frame">
+              <div class="nrb2-frame-bar"><i></i><i></i><i></i></div>
+              <img src="/assets/img/nr-bos/fleet-live-map.jpg" alt="Mappa live di Stoccolma con tecnici e lavori di oggi" loading="lazy" width="1568" height="710">
+              <figcaption>Mappa live di Stoccolma con tecnici e lavori di oggi</figcaption>
+            </figure>
+            <figure class="nrb2-frame">
+              <div class="nrb2-frame-bar"><i></i><i></i><i></i></div>
+              <img src="/assets/img/nr-bos/fleet-dispatch.jpg" alt="Elenco dei tecnici più vicini per un lavoro da assegnare, accanto a mappa e percorso" loading="lazy" width="1568" height="710">
+              <figcaption>Elenco dei tecnici più vicini per un lavoro da assegnare, accanto a mappa e percorso</figcaption>
             </figure>
           </div>
         </div>

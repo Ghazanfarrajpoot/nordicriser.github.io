@@ -166,7 +166,7 @@
             },
             {
               "file": "schedule-month.jpg",
-              "alt": "Månadskalender som visar arbetsordrar schemalagda under september"
+              "alt": "Månadskalender med schemalagda arbetsordrar"
             }
           ]
         },
@@ -255,6 +255,98 @@
             {
               "file": "client-report-pdf.jpg",
               "alt": "Genererad kundrapport-PDF med företagsuppgifter, projektinformation och uppgiftsstatus"
+            }
+          ]
+        },
+        {
+          "slug": "e-signatures",
+          "icon": "pencil",
+          "tabLabel": "E-signaturer",
+          "eyebrow": "Signering",
+          "title": "Kunden signerar på plats, kontrollerbart i efterhand",
+          "body": "Kunden signerar arbetsordern på teknikerns enhet eller via en länk i e-post. Varje signerad PDF har ett fingeravtryck som vem som helst kan kontrollera.",
+          "features": [
+            "Ritad signatur på teknikerns mobil eller surfplatta",
+            "Eller skicka en signeringslänk via e-post, utan konto",
+            "En publik sida visar om en PDF är exakt det som signerades"
+          ],
+          "shots": [
+            {
+              "file": "esign-signoff.jpg",
+              "alt": "Kundsignering med kundens namn och en ritad signatur"
+            },
+            {
+              "file": "esign-verify.jpg",
+              "alt": "Kontrollsida som bekräftar en signerad arbetsorder med signerare, metod och tid"
+            }
+          ]
+        },
+        {
+          "slug": "invoicing",
+          "icon": "scale",
+          "tabLabel": "Fakturering",
+          "eyebrow": "Få betalt",
+          "title": "Fakturor byggda på det arbete ni redan har registrerat",
+          "body": "Hämta godkänd tid, material och resor till en faktura, utfärda den med obruten nummerserie och OCR-nummer och registrera betalningar när de kommer in.",
+          "features": [
+            "Ofakturerad tid, material och resor per projekt — välj vad som ska faktureras",
+            "Moms per rad, obruten fakturanumrering och OCR-nummer",
+            "Betalningar och kreditfakturor kopplade till varje faktura"
+          ],
+          "shots": [
+            {
+              "file": "invoices-list.jpg",
+              "alt": "Fakturalista med utkast, utfärdade och betalda fakturor"
+            },
+            {
+              "file": "invoice-detail.jpg",
+              "alt": "Utfärdad faktura med rader, moms och kvarstående belopp"
+            }
+          ]
+        },
+        {
+          "slug": "inventory",
+          "icon": "briefcase",
+          "tabLabel": "Lager",
+          "eyebrow": "Lager & bilar",
+          "title": "Koll på vad som finns i lagret och i varje servicebil",
+          "body": "Lagret värderas till glidande medelpris. Teknikerna tar material ur sin egen bil på jobbet, och det hamnar på fakturan till försäljningspris.",
+          "features": [
+            "Lager och servicebilar med saldo och värde per plats",
+            "Min- och maxnivåer ger en färdig påfyllningslista",
+            "Reservationer, inventering och en fullständig rörelselogg"
+          ],
+          "shots": [
+            {
+              "file": "inventory-stock.jpg",
+              "alt": "Lagersaldo per plats med tillgängligt antal, medelpris och värde"
+            },
+            {
+              "file": "inventory-restock.jpg",
+              "alt": "Påfyllningslista med bilartiklar under miniminivå och föreslagna förflyttningar"
+            }
+          ]
+        },
+        {
+          "slug": "fleet",
+          "icon": "world",
+          "tabLabel": "Fordon",
+          "eyebrow": "Utskick",
+          "title": "Se teamet på kartan och skicka den som är närmast",
+          "body": "Tekniker som har sagt ja delar sin position bara medan ett jobb pågår. Arbetsledningen ser vem som är var, vem som är ledig och närmast, och ett förslag på dagens rutt.",
+          "features": [
+            "Livekarta med dagens jobb och tekniker — frivilligt, bara under pågående arbete",
+            "Närmaste lediga tekniker, med saknade kompetenser markerade",
+            "Förslag på dagens rutt, och resan till varje jobb loggas för fakturering"
+          ],
+          "shots": [
+            {
+              "file": "fleet-live-map.jpg",
+              "alt": "Livekarta över Stockholm med tekniker och dagens jobb"
+            },
+            {
+              "file": "fleet-dispatch.jpg",
+              "alt": "Lista över närmaste tekniker för ett obemannat jobb, bredvid kartan och dagens rutt"
             }
           ]
         },
